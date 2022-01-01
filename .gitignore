@@ -22,12 +22,10 @@ wheels/
 .installed.cfg
 *.egg
 .env
-.venv
 *.db
 *.sqlite
 *.sqlite3
 .DS_Store
 .vscode/
 .idea/
-*.log
 

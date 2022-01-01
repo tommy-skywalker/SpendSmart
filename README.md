@@ -1,23 +1,21 @@
 # SpendSmart
 
-A comprehensive personal finance management application built with Python.
+A personal finance management application to track expenses, manage budgets, and analyze spending patterns.
 
 ## Features
 
-- Budget tracking and management
-- Expense categorization
-- Financial goal setting
-- Transaction history
-- Analytics and reporting
+- Expense tracking
+- Budget management
+- Spending analytics
+- Category management
 - User authentication
-- Multi-currency support
 
 ## Tech Stack
 
-- **Backend**: Python 3.9+
-- **Framework**: Flask/FastAPI
-- **Database**: PostgreSQL/SQLite
-- **Authentication**: JWT
+- Python 3.9+
+- Flask
+- SQLAlchemy
+- PostgreSQL/SQLite
 
 ## Installation
 
@@ -30,8 +28,4 @@ pip install -r requirements.txt
 ```bash
 python app.py
 ```
-
-## License
-
-MIT
 

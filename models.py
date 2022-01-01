@@ -98,3 +98,4 @@ class Budget(db.Model):
         }
 
 # Add Flask framework
+# Configure database models

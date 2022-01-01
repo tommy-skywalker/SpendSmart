@@ -174,3 +174,4 @@ def get_summary():
         'monthly': [{'year': int(year), 'month': int(month), 'total': float(total)} for year, month, total in monthly_expenses]
     }), 200
 
+# Initial project setup

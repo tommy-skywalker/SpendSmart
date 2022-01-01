@@ -97,3 +97,4 @@ class Budget(db.Model):
             'created_at': self.created_at.isoformat()
         }
 
+# Add Flask framework

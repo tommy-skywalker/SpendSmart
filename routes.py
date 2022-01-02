@@ -175,3 +175,4 @@ def get_summary():
     }), 200
 
 # Initial project setup
+# Add expense tracking models

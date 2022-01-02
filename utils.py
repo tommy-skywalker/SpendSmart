@@ -1,0 +1,58 @@
+from datetime import datetime, timedelta
+from models import db, Category
+import random
+
+def seed_default_categories():
+    """Create default expense categories"""
+    default_categories = [
+        {'name': 'Food & Dining', 'description': 'Restaurants, groceries, and food delivery', 'color': '#e74c3c'},
+        {'name': 'Transportation', 'description': 'Gas, public transport, rideshare', 'color': '#3498db'},
+        {'name': 'Shopping', 'description': 'Clothing, electronics, general shopping', 'color': '#9b59b6'},
+        {'name': 'Bills & Utilities', 'description': 'Electricity, water, internet, phone', 'color': '#f39c12'},
+        {'name': 'Entertainment', 'description': 'Movies, games, subscriptions', 'color': '#1abc9c'},
+        {'name': 'Healthcare', 'description': 'Medical expenses, pharmacy', 'color': '#e67e22'},
+        {'name': 'Education', 'description': 'Courses, books, training', 'color': '#34495e'},
+        {'name': 'Travel', 'description': 'Hotels, flights, vacation expenses', 'color': '#16a085'},
+        {'name': 'Other', 'description': 'Miscellaneous expenses', 'color': '#95a5a6'}
+    ]
+    
+    for cat_data in default_categories:
+        if not Category.query.filter_by(name=cat_data['name']).first():
+            category = Category(**cat_data)
+            db.session.add(category)
+    
+    db.session.commit()
+
+def calculate_monthly_total(user_id, year, month):
+    """Calculate total expenses for a user in a specific month"""
+    from models import Expense
+    from sqlalchemy import func, extract
+    
+    total = db.session.query(func.sum(Expense.amount)).filter(
+        Expense.user_id == user_id,
+        extract('year', Expense.date) == year,
+        extract('month', Expense.date) == month
+    ).scalar()
+    
+    return float(total) if total else 0.0
+
+def get_spending_trend(user_id, months=6):
+    """Get spending trend for the last N months"""
+    from models import Expense
+    from sqlalchemy import func, extract
+    from datetime import datetime, timedelta
+    
+    end_date = datetime.now()
+    start_date = end_date - timedelta(days=months * 30)
+    
+    results = db.session.query(
+        extract('year', Expense.date).label('year'),
+        extract('month', Expense.date).label('month'),
+        func.sum(Expense.amount).label('total')
+    ).filter(
+        Expense.user_id == user_id,
+        Expense.date >= start_date.date()
+    ).group_by('year', 'month').order_by('year', 'month').all()
+    
+    return [{'year': int(year), 'month': int(month), 'total': float(total)} for year, month, total in results]
+

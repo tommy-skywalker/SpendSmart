@@ -56,3 +56,4 @@ def get_spending_trend(user_id, months=6):
     
     return [{'year': int(year), 'month': int(month), 'total': float(total)} for year, month, total in results]
 
+# Create expense CRUD operations

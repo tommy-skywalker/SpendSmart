@@ -177,3 +177,4 @@ def get_summary():
 # Initial project setup
 # Add expense tracking models
 # Add category management
+# Add expense validation

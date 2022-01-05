@@ -10,3 +10,4 @@ class Config:
     JWT_SECRET_KEY = os.environ.get('JWT_SECRET_KEY') or 'jwt-secret-key-change-in-production'
 
 # Add category color coding
+# Create expense search functionality

@@ -101,3 +101,4 @@ class Budget(db.Model):
 # Configure database models
 # Implement user registration
 # Implement spending analytics
+# Refactor authentication logic

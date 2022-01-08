@@ -60,3 +60,4 @@ def get_spending_trend(user_id, months=6):
 # Implement budget tracking
 # Create category-wise spending report
 # Add expense export functionality
+# Optimize database queries

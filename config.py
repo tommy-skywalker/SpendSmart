@@ -12,3 +12,4 @@ class Config:
 # Add category color coding
 # Create expense search functionality
 # Add budget period support
+# Add input validation

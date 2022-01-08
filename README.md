@@ -33,3 +33,5 @@ python app.py
 <!-- Implement date filtering for expenses -->
 
 <!-- Add monthly expense summary -->
+
+<!-- Improve error handling -->

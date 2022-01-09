@@ -27,3 +27,4 @@ if __name__ == '__main__':
 # Set up authentication system
 # Add login endpoint
 # Implement budget alerts
+# Add request logging

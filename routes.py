@@ -178,3 +178,4 @@ def get_summary():
 # Add expense tracking models
 # Add category management
 # Add expense validation
+# Improve API response format

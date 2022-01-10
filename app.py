@@ -28,3 +28,4 @@ if __name__ == '__main__':
 # Add login endpoint
 # Implement budget alerts
 # Add request logging
+# Implement rate limiting

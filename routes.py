@@ -179,3 +179,4 @@ def get_summary():
 # Add category management
 # Add expense validation
 # Improve API response format
+# Add API documentation

@@ -13,3 +13,4 @@ class Config:
 # Create expense search functionality
 # Add budget period support
 # Add input validation
+# Improve code organization

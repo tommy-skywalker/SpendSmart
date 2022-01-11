@@ -180,3 +180,4 @@ def get_summary():
 # Add expense validation
 # Improve API response format
 # Add API documentation
+# Resolve category assignment error

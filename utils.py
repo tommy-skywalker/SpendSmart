@@ -62,3 +62,4 @@ def get_spending_trend(user_id, months=6):
 # Add expense export functionality
 # Optimize database queries
 # Add pagination to expense list
+# Fix expense deletion bug

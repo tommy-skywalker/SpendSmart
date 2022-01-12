@@ -181,3 +181,4 @@ def get_summary():
 # Improve API response format
 # Add API documentation
 # Resolve category assignment error
+# Fix budget calculation

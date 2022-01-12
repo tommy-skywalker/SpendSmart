@@ -35,3 +35,5 @@ python app.py
 <!-- Add monthly expense summary -->
 
 <!-- Improve error handling -->
+
+<!-- Fix timezone handling -->

@@ -183,3 +183,4 @@ def get_summary():
 # Resolve category assignment error
 # Fix budget calculation
 # Resolve database migration issue
+# Fix expense amount validation

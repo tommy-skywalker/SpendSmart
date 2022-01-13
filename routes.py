@@ -182,3 +182,4 @@ def get_summary():
 # Add API documentation
 # Resolve category assignment error
 # Fix budget calculation
+# Resolve database migration issue

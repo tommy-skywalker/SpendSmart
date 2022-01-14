@@ -31,3 +31,4 @@ if __name__ == '__main__':
 # Implement rate limiting
 # Fix date parsing issue
 # Correct authentication token expiry
+# Fix user registration validation

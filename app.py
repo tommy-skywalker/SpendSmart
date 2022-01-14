@@ -32,3 +32,4 @@ if __name__ == '__main__':
 # Fix date parsing issue
 # Correct authentication token expiry
 # Fix user registration validation
+# Add integration tests for routes

@@ -102,3 +102,4 @@ class Budget(db.Model):
 # Implement user registration
 # Implement spending analytics
 # Refactor authentication logic
+# Add unit tests for models

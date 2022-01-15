@@ -103,3 +103,4 @@ class Budget(db.Model):
 # Implement spending analytics
 # Refactor authentication logic
 # Add unit tests for models
+# Add test fixtures

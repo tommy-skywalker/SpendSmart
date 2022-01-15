@@ -185,3 +185,4 @@ def get_summary():
 # Resolve database migration issue
 # Fix expense amount validation
 # Correct category color default
+# Fix failing tests

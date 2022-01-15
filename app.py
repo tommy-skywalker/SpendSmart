@@ -33,3 +33,4 @@ if __name__ == '__main__':
 # Correct authentication token expiry
 # Fix user registration validation
 # Add integration tests for routes
+# Improve test coverage

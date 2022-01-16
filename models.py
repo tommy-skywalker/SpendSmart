@@ -104,3 +104,4 @@ class Budget(db.Model):
 # Refactor authentication logic
 # Add unit tests for models
 # Add test fixtures
+# Test authentication flow

@@ -186,3 +186,4 @@ def get_summary():
 # Fix expense amount validation
 # Correct category color default
 # Fix failing tests
+# Add API endpoint tests

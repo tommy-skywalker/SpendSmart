@@ -14,3 +14,4 @@ class Config:
 # Add budget period support
 # Add input validation
 # Improve code organization
+# Add edge case tests

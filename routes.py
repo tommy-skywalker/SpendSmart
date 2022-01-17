@@ -187,3 +187,4 @@ def get_summary():
 # Correct category color default
 # Fix failing tests
 # Add API endpoint tests
+# Update README

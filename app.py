@@ -34,3 +34,4 @@ if __name__ == '__main__':
 # Fix user registration validation
 # Add integration tests for routes
 # Improve test coverage
+# Add API documentation

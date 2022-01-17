@@ -105,3 +105,4 @@ class Budget(db.Model):
 # Add unit tests for models
 # Add test fixtures
 # Test authentication flow
+# Document authentication flow

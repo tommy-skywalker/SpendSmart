@@ -63,3 +63,4 @@ def get_spending_trend(user_id, months=6):
 # Optimize database queries
 # Add pagination to expense list
 # Fix expense deletion bug
+# Update requirements.txt

@@ -106,3 +106,4 @@ class Budget(db.Model):
 # Add test fixtures
 # Test authentication flow
 # Document authentication flow
+# Add code comments

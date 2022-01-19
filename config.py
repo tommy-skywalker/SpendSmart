@@ -15,3 +15,4 @@ class Config:
 # Add input validation
 # Improve code organization
 # Add edge case tests
+# Document database schema

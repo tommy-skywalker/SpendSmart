@@ -108,3 +108,4 @@ class Budget(db.Model):
 # Document authentication flow
 # Add code comments
 # Add usage examples
+# Update environment variables

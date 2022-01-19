@@ -107,3 +107,4 @@ class Budget(db.Model):
 # Test authentication flow
 # Document authentication flow
 # Add code comments
+# Add usage examples

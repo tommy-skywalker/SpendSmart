@@ -189,3 +189,4 @@ def get_summary():
 # Add API endpoint tests
 # Update README
 # Add development configuration
+# Configure CORS settings

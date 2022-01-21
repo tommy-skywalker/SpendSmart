@@ -190,3 +190,4 @@ def get_summary():
 # Update README
 # Add development configuration
 # Configure CORS settings
+# Configure logging

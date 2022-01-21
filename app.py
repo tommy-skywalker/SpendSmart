@@ -35,3 +35,4 @@ if __name__ == '__main__':
 # Add integration tests for routes
 # Improve test coverage
 # Add API documentation
+# Update .gitignore

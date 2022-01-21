@@ -109,3 +109,4 @@ class Budget(db.Model):
 # Add code comments
 # Add usage examples
 # Update environment variables
+# Add Docker configuration

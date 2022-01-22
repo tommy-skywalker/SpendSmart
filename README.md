@@ -39,3 +39,5 @@ python app.py
 <!-- Fix timezone handling -->
 
 <!-- Add deployment guide -->
+
+<!-- Add error handling middleware -->

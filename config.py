@@ -16,3 +16,4 @@ class Config:
 # Improve code organization
 # Add edge case tests
 # Document database schema
+# Add expense categories endpoint

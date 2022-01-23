@@ -36,3 +36,4 @@ if __name__ == '__main__':
 # Improve test coverage
 # Add API documentation
 # Update .gitignore
+# Add spending trends analysis

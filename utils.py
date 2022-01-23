@@ -65,3 +65,4 @@ def get_spending_trend(user_id, months=6):
 # Fix expense deletion bug
 # Update requirements.txt
 # Add production config
+# Add expense recurrence support

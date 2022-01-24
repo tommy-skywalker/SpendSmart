@@ -17,3 +17,4 @@ class Config:
 # Add edge case tests
 # Document database schema
 # Add expense categories endpoint
+# Implement expense tags

@@ -192,3 +192,4 @@ def get_summary():
 # Configure CORS settings
 # Configure logging
 # Create budget vs actual comparison
+# Create spending goals

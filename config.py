@@ -18,3 +18,4 @@ class Config:
 # Document database schema
 # Add expense categories endpoint
 # Implement expense tags
+# Add expense attachments

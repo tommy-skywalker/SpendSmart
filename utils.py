@@ -66,3 +66,4 @@ def get_spending_trend(user_id, months=6):
 # Update requirements.txt
 # Add production config
 # Add expense recurrence support
+# Improve API response structure

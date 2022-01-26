@@ -111,3 +111,4 @@ class Budget(db.Model):
 # Update environment variables
 # Add Docker configuration
 # Implement expense sharing
+# Implement sorting options

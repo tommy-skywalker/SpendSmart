@@ -19,3 +19,4 @@ class Config:
 # Add expense categories endpoint
 # Implement expense tags
 # Add expense attachments
+# Add filtering parameters

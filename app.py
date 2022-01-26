@@ -37,3 +37,4 @@ if __name__ == '__main__':
 # Add API documentation
 # Update .gitignore
 # Add spending trends analysis
+# Add response pagination

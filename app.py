@@ -38,3 +38,4 @@ if __name__ == '__main__':
 # Update .gitignore
 # Add spending trends analysis
 # Add response pagination
+# Improve error messages

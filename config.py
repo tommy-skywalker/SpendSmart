@@ -20,3 +20,4 @@ class Config:
 # Implement expense tags
 # Add expense attachments
 # Add filtering parameters
+# Add request validation

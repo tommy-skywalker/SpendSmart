@@ -47,3 +47,5 @@ python app.py
 <!-- Add expense reminders -->
 
 <!-- Add database indexes -->
+
+<!-- Optimize expense queries -->

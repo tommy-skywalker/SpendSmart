@@ -39,3 +39,4 @@ if __name__ == '__main__':
 # Add spending trends analysis
 # Add response pagination
 # Improve error messages
+# Add response compression

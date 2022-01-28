@@ -45,3 +45,5 @@ python app.py
 <!-- Implement expense filtering -->
 
 <!-- Add expense reminders -->
+
+<!-- Add database indexes -->

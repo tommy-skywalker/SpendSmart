@@ -22,3 +22,4 @@ class Config:
 # Add filtering parameters
 # Add request validation
 # Add database constraints
+# Add audit logging

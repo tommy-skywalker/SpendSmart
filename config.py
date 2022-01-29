@@ -21,3 +21,4 @@ class Config:
 # Add expense attachments
 # Add filtering parameters
 # Add request validation
+# Add database constraints

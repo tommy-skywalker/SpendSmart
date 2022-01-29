@@ -193,3 +193,4 @@ def get_summary():
 # Configure logging
 # Create budget vs actual comparison
 # Create spending goals
+# Implement soft deletes

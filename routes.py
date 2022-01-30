@@ -194,3 +194,4 @@ def get_summary():
 # Create budget vs actual comparison
 # Create spending goals
 # Implement soft deletes
+# Improve data integrity

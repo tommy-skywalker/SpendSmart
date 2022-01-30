@@ -40,3 +40,4 @@ if __name__ == '__main__':
 # Add response pagination
 # Improve error messages
 # Add response compression
+# Add database migrations

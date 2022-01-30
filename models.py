@@ -112,3 +112,4 @@ class Budget(db.Model):
 # Add Docker configuration
 # Implement expense sharing
 # Implement sorting options
+# Optimize category queries

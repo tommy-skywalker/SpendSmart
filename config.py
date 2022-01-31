@@ -24,3 +24,4 @@ class Config:
 # Add database constraints
 # Add audit logging
 # Add password strength validation
+# Add rate limiting

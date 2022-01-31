@@ -23,3 +23,4 @@ class Config:
 # Add request validation
 # Add database constraints
 # Add audit logging
+# Add password strength validation

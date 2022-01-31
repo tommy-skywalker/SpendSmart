@@ -68,3 +68,4 @@ def get_spending_trend(user_id, months=6):
 # Add expense recurrence support
 # Improve API response structure
 # Implement caching
+# Implement JWT refresh tokens

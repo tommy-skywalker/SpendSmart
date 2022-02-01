@@ -113,3 +113,4 @@ class Budget(db.Model):
 # Implement expense sharing
 # Implement sorting options
 # Optimize category queries
+# Add CSRF protection

@@ -195,3 +195,4 @@ def get_summary():
 # Create spending goals
 # Implement soft deletes
 # Improve data integrity
+# Improve input sanitization

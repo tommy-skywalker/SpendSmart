@@ -25,3 +25,4 @@ class Config:
 # Add audit logging
 # Add password strength validation
 # Add rate limiting
+# Improve authentication security

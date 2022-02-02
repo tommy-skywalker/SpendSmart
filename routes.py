@@ -196,3 +196,4 @@ def get_summary():
 # Implement soft deletes
 # Improve data integrity
 # Improve input sanitization
+# Optimize expense retrieval

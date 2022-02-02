@@ -49,3 +49,5 @@ python app.py
 <!-- Add database indexes -->
 
 <!-- Optimize expense queries -->
+
+<!-- Add session management -->

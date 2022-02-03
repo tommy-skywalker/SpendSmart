@@ -70,3 +70,4 @@ def get_spending_trend(user_id, months=6):
 # Implement caching
 # Implement JWT refresh tokens
 # Implement query caching
+# Optimize category loading

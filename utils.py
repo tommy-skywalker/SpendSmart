@@ -69,3 +69,4 @@ def get_spending_trend(user_id, months=6):
 # Improve API response structure
 # Implement caching
 # Implement JWT refresh tokens
+# Implement query caching

@@ -26,3 +26,4 @@ class Config:
 # Add password strength validation
 # Add rate limiting
 # Improve authentication security
+# Add database connection pooling

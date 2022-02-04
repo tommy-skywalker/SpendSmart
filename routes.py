@@ -197,3 +197,4 @@ def get_summary():
 # Improve data integrity
 # Improve input sanitization
 # Optimize expense retrieval
+# Add lazy loading for relationships

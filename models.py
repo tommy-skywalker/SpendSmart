@@ -115,3 +115,4 @@ class Budget(db.Model):
 # Optimize category queries
 # Add CSRF protection
 # Implement secure password reset
+# Optimize budget calculations

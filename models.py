@@ -116,3 +116,4 @@ class Budget(db.Model):
 # Add CSRF protection
 # Implement secure password reset
 # Optimize budget calculations
+# Implement recurring expenses

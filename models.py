@@ -117,3 +117,4 @@ class Budget(db.Model):
 # Implement secure password reset
 # Optimize budget calculations
 # Implement recurring expenses
+# Add expense splitting

@@ -118,3 +118,4 @@ class Budget(db.Model):
 # Optimize budget calculations
 # Implement recurring expenses
 # Add expense splitting
+# Create expense reports

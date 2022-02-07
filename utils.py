@@ -72,3 +72,4 @@ def get_spending_trend(user_id, months=6):
 # Implement query caching
 # Optimize category loading
 # Add expense templates
+# Add multi-currency support

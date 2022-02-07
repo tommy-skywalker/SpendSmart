@@ -73,3 +73,4 @@ def get_spending_trend(user_id, months=6):
 # Optimize category loading
 # Add expense templates
 # Add multi-currency support
+# Create expense categories hierarchy

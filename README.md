@@ -53,3 +53,5 @@ python app.py
 <!-- Add session management -->
 
 <!-- Add data export -->
+
+<!-- Improve code structure -->

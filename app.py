@@ -43,3 +43,4 @@ if __name__ == '__main__':
 # Add database migrations
 # Add background job processing
 # Implement expense import
+# Extract business logic

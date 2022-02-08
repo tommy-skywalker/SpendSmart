@@ -198,3 +198,4 @@ def get_summary():
 # Improve input sanitization
 # Optimize expense retrieval
 # Add lazy loading for relationships
+# Refactor route handlers

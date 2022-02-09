@@ -55,3 +55,5 @@ python app.py
 <!-- Add data export -->
 
 <!-- Improve code structure -->
+
+<!-- Improve error handling -->

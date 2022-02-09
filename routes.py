@@ -199,3 +199,4 @@ def get_summary():
 # Optimize expense retrieval
 # Add lazy loading for relationships
 # Refactor route handlers
+# Add service layer

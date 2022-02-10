@@ -119,3 +119,4 @@ class Budget(db.Model):
 # Implement recurring expenses
 # Add expense splitting
 # Create expense reports
+# Update dependencies

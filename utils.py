@@ -75,3 +75,4 @@ def get_spending_trend(user_id, months=6):
 # Add multi-currency support
 # Create expense categories hierarchy
 # Add type hints
+# Refactor utilities

@@ -45,3 +45,4 @@ if __name__ == '__main__':
 # Implement expense import
 # Extract business logic
 # Refactor models
+# Fix deprecated warnings

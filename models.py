@@ -120,3 +120,4 @@ class Budget(db.Model):
 # Add expense splitting
 # Create expense reports
 # Update dependencies
+# Clean up unused code

@@ -59,3 +59,5 @@ python app.py
 <!-- Improve error handling -->
 
 <!-- Update Flask version -->
+
+<!-- Add linting rules -->

@@ -61,3 +61,5 @@ python app.py
 <!-- Update Flask version -->
 
 <!-- Add linting rules -->
+
+<!-- Update documentation -->

@@ -47,3 +47,4 @@ if __name__ == '__main__':
 # Refactor models
 # Fix deprecated warnings
 # Improve code quality
+# Set up authentication system

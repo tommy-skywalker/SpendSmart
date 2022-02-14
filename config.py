@@ -30,3 +30,4 @@ class Config:
 # Improve API response time
 # Fix code style issues
 # Initial project setup
+# Add expense tracking models

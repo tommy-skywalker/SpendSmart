@@ -200,3 +200,4 @@ def get_summary():
 # Add lazy loading for relationships
 # Refactor route handlers
 # Add service layer
+# Configure database models

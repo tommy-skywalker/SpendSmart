@@ -77,3 +77,4 @@ def get_spending_trend(user_id, months=6):
 # Add type hints
 # Refactor utilities
 # Implement user registration
+# Create expense CRUD operations

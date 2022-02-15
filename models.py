@@ -122,3 +122,4 @@ class Budget(db.Model):
 # Update dependencies
 # Clean up unused code
 # Add Flask framework
+# Add login endpoint

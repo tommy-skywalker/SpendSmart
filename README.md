@@ -63,3 +63,5 @@ python app.py
 <!-- Add linting rules -->
 
 <!-- Update documentation -->
+
+<!-- Add category management -->

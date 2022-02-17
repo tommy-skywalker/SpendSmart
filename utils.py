@@ -80,3 +80,4 @@ def get_spending_trend(user_id, months=6):
 # Create expense CRUD operations
 # Implement budget tracking
 # Add category color coding
+# Create expense search functionality

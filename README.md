@@ -65,3 +65,5 @@ python app.py
 <!-- Update documentation -->
 
 <!-- Add category management -->
+
+<!-- Add monthly expense summary -->

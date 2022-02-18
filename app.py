@@ -48,3 +48,4 @@ if __name__ == '__main__':
 # Fix deprecated warnings
 # Improve code quality
 # Set up authentication system
+# Implement spending analytics

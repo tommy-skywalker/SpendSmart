@@ -202,3 +202,4 @@ def get_summary():
 # Add service layer
 # Configure database models
 # Add budget period support
+# Refactor authentication logic

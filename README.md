@@ -67,3 +67,5 @@ python app.py
 <!-- Add category management -->
 
 <!-- Add monthly expense summary -->
+
+<!-- Improve error handling -->

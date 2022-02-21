@@ -69,3 +69,5 @@ python app.py
 <!-- Add monthly expense summary -->
 
 <!-- Improve error handling -->
+
+<!-- Add pagination to expense list -->

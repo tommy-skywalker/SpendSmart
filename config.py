@@ -31,3 +31,4 @@ class Config:
 # Fix code style issues
 # Initial project setup
 # Add expense tracking models
+# Optimize database queries

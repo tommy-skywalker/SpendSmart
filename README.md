@@ -71,3 +71,5 @@ python app.py
 <!-- Improve error handling -->
 
 <!-- Add pagination to expense list -->
+
+<!-- Add API documentation -->

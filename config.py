@@ -35,3 +35,4 @@ class Config:
 # Improve API response format
 # Implement rate limiting
 # Fix date parsing issue
+# Fix expense deletion bug

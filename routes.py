@@ -203,3 +203,4 @@ def get_summary():
 # Configure database models
 # Add budget period support
 # Refactor authentication logic
+# Improve code organization

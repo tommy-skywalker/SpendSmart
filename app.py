@@ -50,3 +50,4 @@ if __name__ == '__main__':
 # Set up authentication system
 # Implement spending analytics
 # Resolve category assignment error
+# Fix budget calculation

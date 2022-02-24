@@ -204,3 +204,4 @@ def get_summary():
 # Add budget period support
 # Refactor authentication logic
 # Improve code organization
+# Correct authentication token expiry

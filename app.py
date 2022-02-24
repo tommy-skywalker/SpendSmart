@@ -49,3 +49,4 @@ if __name__ == '__main__':
 # Improve code quality
 # Set up authentication system
 # Implement spending analytics
+# Resolve category assignment error

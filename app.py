@@ -51,3 +51,4 @@ if __name__ == '__main__':
 # Implement spending analytics
 # Resolve category assignment error
 # Fix budget calculation
+# Resolve database migration issue

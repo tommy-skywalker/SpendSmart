@@ -85,3 +85,4 @@ def get_spending_trend(user_id, months=6):
 # Add expense export functionality
 # Implement budget alerts
 # Add request logging
+# Fix expense amount validation

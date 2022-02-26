@@ -205,3 +205,4 @@ def get_summary():
 # Refactor authentication logic
 # Improve code organization
 # Correct authentication token expiry
+# Fix user registration validation

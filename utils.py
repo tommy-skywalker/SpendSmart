@@ -86,3 +86,4 @@ def get_spending_trend(user_id, months=6):
 # Implement budget alerts
 # Add request logging
 # Fix expense amount validation
+# Add integration tests for routes

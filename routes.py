@@ -207,3 +207,4 @@ def get_summary():
 # Correct authentication token expiry
 # Fix user registration validation
 # Add unit tests for models
+# Improve test coverage

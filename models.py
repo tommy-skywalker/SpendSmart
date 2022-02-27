@@ -127,3 +127,4 @@ class Budget(db.Model):
 # Implement date filtering for expenses
 # Add input validation
 # Fix timezone handling
+# Add test fixtures

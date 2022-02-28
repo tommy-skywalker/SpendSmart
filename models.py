@@ -129,3 +129,4 @@ class Budget(db.Model):
 # Fix timezone handling
 # Add test fixtures
 # Add API endpoint tests
+# Test authentication flow

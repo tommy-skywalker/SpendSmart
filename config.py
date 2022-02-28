@@ -36,3 +36,4 @@ class Config:
 # Implement rate limiting
 # Fix date parsing issue
 # Fix expense deletion bug
+# Fix failing tests

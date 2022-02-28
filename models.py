@@ -128,3 +128,4 @@ class Budget(db.Model):
 # Add input validation
 # Fix timezone handling
 # Add test fixtures
+# Add API endpoint tests

@@ -37,3 +37,4 @@ class Config:
 # Fix date parsing issue
 # Fix expense deletion bug
 # Fix failing tests
+# Update README

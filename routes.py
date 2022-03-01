@@ -208,3 +208,4 @@ def get_summary():
 # Fix user registration validation
 # Add unit tests for models
 # Improve test coverage
+# Add edge case tests

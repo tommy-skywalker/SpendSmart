@@ -55,3 +55,4 @@ if __name__ == '__main__':
 # Correct category color default
 # Add API documentation
 # Add code comments
+# Update requirements.txt

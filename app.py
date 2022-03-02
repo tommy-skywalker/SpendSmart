@@ -54,3 +54,4 @@ if __name__ == '__main__':
 # Resolve database migration issue
 # Correct category color default
 # Add API documentation
+# Add code comments

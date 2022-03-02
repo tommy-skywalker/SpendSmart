@@ -87,3 +87,4 @@ def get_spending_trend(user_id, months=6):
 # Add request logging
 # Fix expense amount validation
 # Add integration tests for routes
+# Document authentication flow

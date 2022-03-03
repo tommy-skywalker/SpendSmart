@@ -38,3 +38,4 @@ class Config:
 # Fix expense deletion bug
 # Fix failing tests
 # Update README
+# Document database schema

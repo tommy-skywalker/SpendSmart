@@ -130,3 +130,4 @@ class Budget(db.Model):
 # Add test fixtures
 # Add API endpoint tests
 # Test authentication flow
+# Add deployment guide

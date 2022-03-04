@@ -57,3 +57,4 @@ if __name__ == '__main__':
 # Add code comments
 # Update requirements.txt
 # Add usage examples
+# Configure CORS settings

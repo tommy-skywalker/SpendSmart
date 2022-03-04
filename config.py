@@ -39,3 +39,4 @@ class Config:
 # Fix failing tests
 # Update README
 # Document database schema
+# Add development configuration

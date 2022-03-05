@@ -73,3 +73,5 @@ python app.py
 <!-- Add pagination to expense list -->
 
 <!-- Add API documentation -->
+
+<!-- Add Docker configuration -->

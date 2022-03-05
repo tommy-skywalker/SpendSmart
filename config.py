@@ -40,3 +40,4 @@ class Config:
 # Update README
 # Document database schema
 # Add development configuration
+# Update .gitignore

@@ -58,3 +58,4 @@ if __name__ == '__main__':
 # Update requirements.txt
 # Add usage examples
 # Configure CORS settings
+# Add expense categories endpoint

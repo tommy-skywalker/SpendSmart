@@ -211,3 +211,4 @@ def get_summary():
 # Add edge case tests
 # Add production config
 # Configure logging
+# Add error handling middleware

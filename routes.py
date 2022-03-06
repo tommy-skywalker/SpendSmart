@@ -210,3 +210,4 @@ def get_summary():
 # Improve test coverage
 # Add edge case tests
 # Add production config
+# Configure logging

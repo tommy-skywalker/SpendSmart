@@ -132,3 +132,4 @@ class Budget(db.Model):
 # Test authentication flow
 # Add deployment guide
 # Update environment variables
+# Implement expense filtering

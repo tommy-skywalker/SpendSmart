@@ -133,3 +133,4 @@ class Budget(db.Model):
 # Add deployment guide
 # Update environment variables
 # Implement expense filtering
+# Add spending trends analysis

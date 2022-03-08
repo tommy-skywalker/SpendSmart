@@ -134,3 +134,4 @@ class Budget(db.Model):
 # Update environment variables
 # Implement expense filtering
 # Add spending trends analysis
+# Add expense recurrence support

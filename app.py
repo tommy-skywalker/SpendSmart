@@ -59,3 +59,4 @@ if __name__ == '__main__':
 # Add usage examples
 # Configure CORS settings
 # Add expense categories endpoint
+# Add expense attachments

@@ -212,3 +212,4 @@ def get_summary():
 # Add production config
 # Configure logging
 # Add error handling middleware
+# Implement expense sharing

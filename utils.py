@@ -89,3 +89,4 @@ def get_spending_trend(user_id, months=6):
 # Add integration tests for routes
 # Document authentication flow
 # Create budget vs actual comparison
+# Add expense reminders

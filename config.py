@@ -41,3 +41,4 @@ class Config:
 # Document database schema
 # Add development configuration
 # Update .gitignore
+# Create spending goals

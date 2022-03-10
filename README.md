@@ -77,3 +77,5 @@ python app.py
 <!-- Add Docker configuration -->
 
 <!-- Implement expense tags -->
+
+<!-- Implement sorting options -->

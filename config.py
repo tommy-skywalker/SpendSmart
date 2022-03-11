@@ -42,3 +42,4 @@ class Config:
 # Add development configuration
 # Update .gitignore
 # Create spending goals
+# Improve error messages

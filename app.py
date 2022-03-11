@@ -60,3 +60,4 @@ if __name__ == '__main__':
 # Configure CORS settings
 # Add expense categories endpoint
 # Add expense attachments
+# Add filtering parameters

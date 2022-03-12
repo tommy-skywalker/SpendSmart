@@ -83,3 +83,5 @@ python app.py
 <!-- Add request validation -->
 
 <!-- Implement caching -->
+
+<!-- Add response compression -->

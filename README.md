@@ -81,3 +81,5 @@ python app.py
 <!-- Implement sorting options -->
 
 <!-- Add request validation -->
+
+<!-- Implement caching -->

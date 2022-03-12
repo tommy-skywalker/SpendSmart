@@ -91,3 +91,4 @@ def get_spending_trend(user_id, months=6):
 # Create budget vs actual comparison
 # Add expense reminders
 # Improve API response structure
+# Add database indexes

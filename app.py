@@ -61,3 +61,4 @@ if __name__ == '__main__':
 # Add expense categories endpoint
 # Add expense attachments
 # Add filtering parameters
+# Implement soft deletes

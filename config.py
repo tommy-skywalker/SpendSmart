@@ -43,3 +43,4 @@ class Config:
 # Update .gitignore
 # Create spending goals
 # Improve error messages
+# Optimize expense queries

@@ -137,3 +137,4 @@ class Budget(db.Model):
 # Add expense recurrence support
 # Add response pagination
 # Add database constraints
+# Optimize category queries

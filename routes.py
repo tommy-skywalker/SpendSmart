@@ -213,3 +213,4 @@ def get_summary():
 # Configure logging
 # Add error handling middleware
 # Implement expense sharing
+# Add audit logging

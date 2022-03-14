@@ -138,3 +138,4 @@ class Budget(db.Model):
 # Add response pagination
 # Add database constraints
 # Optimize category queries
+# Add database migrations

@@ -92,3 +92,4 @@ def get_spending_trend(user_id, months=6):
 # Add expense reminders
 # Improve API response structure
 # Add database indexes
+# Improve data integrity

@@ -85,3 +85,5 @@ python app.py
 <!-- Implement caching -->
 
 <!-- Add response compression -->
+
+<!-- Implement JWT refresh tokens -->

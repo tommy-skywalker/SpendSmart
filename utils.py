@@ -93,3 +93,4 @@ def get_spending_trend(user_id, months=6):
 # Improve API response structure
 # Add database indexes
 # Improve data integrity
+# Improve input sanitization

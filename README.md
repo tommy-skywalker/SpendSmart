@@ -87,3 +87,5 @@ python app.py
 <!-- Add response compression -->
 
 <!-- Implement JWT refresh tokens -->
+
+<!-- Add rate limiting -->

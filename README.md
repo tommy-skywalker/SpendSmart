@@ -89,3 +89,5 @@ python app.py
 <!-- Implement JWT refresh tokens -->
 
 <!-- Add rate limiting -->
+
+<!-- Add CSRF protection -->

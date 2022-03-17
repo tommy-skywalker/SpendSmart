@@ -139,3 +139,4 @@ class Budget(db.Model):
 # Add database constraints
 # Optimize category queries
 # Add database migrations
+# Implement secure password reset

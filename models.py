@@ -140,3 +140,4 @@ class Budget(db.Model):
 # Optimize category queries
 # Add database migrations
 # Implement secure password reset
+# Improve authentication security

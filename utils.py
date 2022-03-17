@@ -94,3 +94,4 @@ def get_spending_trend(user_id, months=6):
 # Add database indexes
 # Improve data integrity
 # Improve input sanitization
+# Add session management

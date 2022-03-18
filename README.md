@@ -91,3 +91,5 @@ python app.py
 <!-- Add rate limiting -->
 
 <!-- Add CSRF protection -->
+
+<!-- Implement query caching -->

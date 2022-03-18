@@ -63,3 +63,4 @@ if __name__ == '__main__':
 # Add filtering parameters
 # Implement soft deletes
 # Add password strength validation
+# Optimize expense retrieval

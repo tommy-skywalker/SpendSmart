@@ -141,3 +141,4 @@ class Budget(db.Model):
 # Add database migrations
 # Implement secure password reset
 # Improve authentication security
+# Add database connection pooling

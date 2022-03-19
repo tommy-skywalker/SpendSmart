@@ -214,3 +214,4 @@ def get_summary():
 # Add error handling middleware
 # Implement expense sharing
 # Add audit logging
+# Optimize category loading

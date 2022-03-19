@@ -64,3 +64,4 @@ if __name__ == '__main__':
 # Implement soft deletes
 # Add password strength validation
 # Optimize expense retrieval
+# Add lazy loading for relationships

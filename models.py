@@ -142,3 +142,4 @@ class Budget(db.Model):
 # Implement secure password reset
 # Improve authentication security
 # Add database connection pooling
+# Add background job processing

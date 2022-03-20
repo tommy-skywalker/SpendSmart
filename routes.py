@@ -215,3 +215,4 @@ def get_summary():
 # Implement expense sharing
 # Add audit logging
 # Optimize category loading
+# Add expense templates

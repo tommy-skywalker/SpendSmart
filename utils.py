@@ -96,3 +96,4 @@ def get_spending_trend(user_id, months=6):
 # Improve input sanitization
 # Add session management
 # Optimize budget calculations
+# Create expense reports

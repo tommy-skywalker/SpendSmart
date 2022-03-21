@@ -93,3 +93,5 @@ python app.py
 <!-- Add CSRF protection -->
 
 <!-- Implement query caching -->
+
+<!-- Add expense splitting -->

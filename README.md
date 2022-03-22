@@ -95,3 +95,5 @@ python app.py
 <!-- Implement query caching -->
 
 <!-- Add expense splitting -->
+
+<!-- Implement expense import -->

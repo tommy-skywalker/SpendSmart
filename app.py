@@ -66,3 +66,4 @@ if __name__ == '__main__':
 # Optimize expense retrieval
 # Add lazy loading for relationships
 # Improve API response time
+# Add multi-currency support

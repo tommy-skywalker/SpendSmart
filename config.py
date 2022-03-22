@@ -44,3 +44,4 @@ class Config:
 # Create spending goals
 # Improve error messages
 # Optimize expense queries
+# Add data export

@@ -45,3 +45,4 @@ class Config:
 # Improve error messages
 # Optimize expense queries
 # Add data export
+# Extract business logic

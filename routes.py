@@ -216,3 +216,4 @@ def get_summary():
 # Add audit logging
 # Optimize category loading
 # Add expense templates
+# Refactor route handlers

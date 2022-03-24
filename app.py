@@ -68,3 +68,4 @@ if __name__ == '__main__':
 # Improve API response time
 # Add multi-currency support
 # Create expense categories hierarchy
+# Refactor models

@@ -144,3 +144,4 @@ class Budget(db.Model):
 # Add database connection pooling
 # Add background job processing
 # Implement recurring expenses
+# Improve code structure

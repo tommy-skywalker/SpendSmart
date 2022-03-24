@@ -46,3 +46,4 @@ class Config:
 # Optimize expense queries
 # Add data export
 # Extract business logic
+# Add service layer

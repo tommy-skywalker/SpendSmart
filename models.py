@@ -145,3 +145,4 @@ class Budget(db.Model):
 # Add background job processing
 # Implement recurring expenses
 # Improve code structure
+# Improve error handling

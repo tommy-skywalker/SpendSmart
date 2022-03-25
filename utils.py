@@ -97,3 +97,4 @@ def get_spending_trend(user_id, months=6):
 # Add session management
 # Optimize budget calculations
 # Create expense reports
+# Refactor utilities

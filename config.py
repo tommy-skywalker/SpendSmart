@@ -47,3 +47,4 @@ class Config:
 # Add data export
 # Extract business logic
 # Add service layer
+# Add type hints

@@ -97,3 +97,5 @@ python app.py
 <!-- Add expense splitting -->
 
 <!-- Implement expense import -->
+
+<!-- Fix deprecated warnings -->

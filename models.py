@@ -146,3 +146,4 @@ class Budget(db.Model):
 # Implement recurring expenses
 # Improve code structure
 # Improve error handling
+# Update Flask version

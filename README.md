@@ -99,3 +99,5 @@ python app.py
 <!-- Implement expense import -->
 
 <!-- Fix deprecated warnings -->
+
+<!-- Clean up unused code -->

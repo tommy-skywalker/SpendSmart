@@ -103,3 +103,5 @@ python app.py
 <!-- Clean up unused code -->
 
 <!-- Improve code quality -->
+
+<!-- Add linting rules -->

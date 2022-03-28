@@ -69,3 +69,4 @@ if __name__ == '__main__':
 # Add multi-currency support
 # Create expense categories hierarchy
 # Refactor models
+# Fix code style issues

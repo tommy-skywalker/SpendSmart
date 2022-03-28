@@ -105,3 +105,5 @@ python app.py
 <!-- Improve code quality -->
 
 <!-- Add linting rules -->
+
+<!-- Initial project setup -->

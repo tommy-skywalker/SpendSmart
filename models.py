@@ -147,3 +147,4 @@ class Budget(db.Model):
 # Improve code structure
 # Improve error handling
 # Update Flask version
+# Update documentation

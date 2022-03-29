@@ -49,3 +49,4 @@ class Config:
 # Add service layer
 # Add type hints
 # Update dependencies
+# Add Flask framework

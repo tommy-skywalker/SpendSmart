@@ -107,3 +107,5 @@ python app.py
 <!-- Add linting rules -->
 
 <!-- Initial project setup -->
+
+<!-- Set up authentication system -->

@@ -217,3 +217,4 @@ def get_summary():
 # Optimize category loading
 # Add expense templates
 # Refactor route handlers
+# Configure database models

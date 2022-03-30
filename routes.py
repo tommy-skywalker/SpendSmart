@@ -218,3 +218,4 @@ def get_summary():
 # Add expense templates
 # Refactor route handlers
 # Configure database models
+# Add expense tracking models

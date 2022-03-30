@@ -109,3 +109,5 @@ python app.py
 <!-- Initial project setup -->
 
 <!-- Set up authentication system -->
+
+<!-- Implement user registration -->

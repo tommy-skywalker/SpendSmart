@@ -50,3 +50,4 @@ class Config:
 # Add type hints
 # Update dependencies
 # Add Flask framework
+# Create expense CRUD operations

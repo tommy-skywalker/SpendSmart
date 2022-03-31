@@ -149,3 +149,4 @@ class Budget(db.Model):
 # Update Flask version
 # Update documentation
 # Add category management
+# Implement budget tracking

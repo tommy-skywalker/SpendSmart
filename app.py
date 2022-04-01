@@ -70,3 +70,4 @@ if __name__ == '__main__':
 # Create expense categories hierarchy
 # Refactor models
 # Fix code style issues
+# Add category color coding

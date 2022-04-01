@@ -51,3 +51,4 @@ class Config:
 # Update dependencies
 # Add Flask framework
 # Create expense CRUD operations
+# Add expense validation

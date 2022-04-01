@@ -150,3 +150,4 @@ class Budget(db.Model):
 # Update documentation
 # Add category management
 # Implement budget tracking
+# Implement date filtering for expenses

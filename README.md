@@ -111,3 +111,5 @@ python app.py
 <!-- Set up authentication system -->
 
 <!-- Implement user registration -->
+
+<!-- Implement spending analytics -->

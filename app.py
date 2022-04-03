@@ -73,3 +73,4 @@ if __name__ == '__main__':
 # Add category color coding
 # Add budget period support
 # Add monthly expense summary
+# Create category-wise spending report

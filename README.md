@@ -113,3 +113,5 @@ python app.py
 <!-- Implement user registration -->
 
 <!-- Implement spending analytics -->
+
+<!-- Add expense export functionality -->

@@ -72,3 +72,4 @@ if __name__ == '__main__':
 # Fix code style issues
 # Add category color coding
 # Add budget period support
+# Add monthly expense summary

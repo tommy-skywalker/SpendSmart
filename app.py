@@ -74,3 +74,4 @@ if __name__ == '__main__':
 # Add budget period support
 # Add monthly expense summary
 # Create category-wise spending report
+# Implement budget alerts

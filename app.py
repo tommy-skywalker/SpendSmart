@@ -77,3 +77,4 @@ if __name__ == '__main__':
 # Implement budget alerts
 # Refactor authentication logic
 # Add input validation
+# Optimize database queries

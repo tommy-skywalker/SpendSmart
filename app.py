@@ -76,3 +76,4 @@ if __name__ == '__main__':
 # Create category-wise spending report
 # Implement budget alerts
 # Refactor authentication logic
+# Add input validation

@@ -153,3 +153,4 @@ class Budget(db.Model):
 # Implement date filtering for expenses
 # Create expense search functionality
 # Improve error handling
+# Add pagination to expense list

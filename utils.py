@@ -99,3 +99,4 @@ def get_spending_trend(user_id, months=6):
 # Create expense reports
 # Refactor utilities
 # Add login endpoint
+# Add request logging

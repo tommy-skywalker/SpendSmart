@@ -115,3 +115,5 @@ python app.py
 <!-- Implement spending analytics -->
 
 <!-- Add expense export functionality -->
+
+<!-- Improve API response format -->

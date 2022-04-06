@@ -100,3 +100,4 @@ def get_spending_trend(user_id, months=6):
 # Refactor utilities
 # Add login endpoint
 # Add request logging
+# Implement rate limiting

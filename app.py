@@ -78,3 +78,4 @@ if __name__ == '__main__':
 # Refactor authentication logic
 # Add input validation
 # Optimize database queries
+# Add API documentation

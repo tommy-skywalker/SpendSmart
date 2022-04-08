@@ -220,3 +220,4 @@ def get_summary():
 # Configure database models
 # Add expense tracking models
 # Fix date parsing issue
+# Resolve category assignment error

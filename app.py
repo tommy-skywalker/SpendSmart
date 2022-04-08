@@ -79,3 +79,4 @@ if __name__ == '__main__':
 # Add input validation
 # Optimize database queries
 # Add API documentation
+# Fix budget calculation

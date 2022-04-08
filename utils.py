@@ -101,3 +101,4 @@ def get_spending_trend(user_id, months=6):
 # Add login endpoint
 # Add request logging
 # Implement rate limiting
+# Fix expense deletion bug

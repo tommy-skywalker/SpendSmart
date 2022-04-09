@@ -117,3 +117,5 @@ python app.py
 <!-- Add expense export functionality -->
 
 <!-- Improve API response format -->
+
+<!-- Correct authentication token expiry -->

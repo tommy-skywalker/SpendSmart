@@ -119,3 +119,5 @@ python app.py
 <!-- Improve API response format -->
 
 <!-- Correct authentication token expiry -->
+
+<!-- Fix expense amount validation -->

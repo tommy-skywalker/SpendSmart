@@ -222,3 +222,4 @@ def get_summary():
 # Fix date parsing issue
 # Resolve category assignment error
 # Correct category color default
+# Fix user registration validation

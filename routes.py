@@ -221,3 +221,4 @@ def get_summary():
 # Add expense tracking models
 # Fix date parsing issue
 # Resolve category assignment error
+# Correct category color default

@@ -103,3 +103,4 @@ def get_spending_trend(user_id, months=6):
 # Implement rate limiting
 # Fix expense deletion bug
 # Fix timezone handling
+# Add unit tests for models

@@ -121,3 +121,5 @@ python app.py
 <!-- Correct authentication token expiry -->
 
 <!-- Fix expense amount validation -->
+
+<!-- Improve test coverage -->

@@ -223,3 +223,4 @@ def get_summary():
 # Resolve category assignment error
 # Correct category color default
 # Fix user registration validation
+# Add integration tests for routes

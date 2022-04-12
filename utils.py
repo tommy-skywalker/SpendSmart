@@ -105,3 +105,4 @@ def get_spending_trend(user_id, months=6):
 # Fix timezone handling
 # Add unit tests for models
 # Add test fixtures
+# Add API endpoint tests

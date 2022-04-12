@@ -123,3 +123,5 @@ python app.py
 <!-- Fix expense amount validation -->
 
 <!-- Improve test coverage -->
+
+<!-- Fix failing tests -->

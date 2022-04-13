@@ -125,3 +125,5 @@ python app.py
 <!-- Improve test coverage -->
 
 <!-- Fix failing tests -->
+
+<!-- Test authentication flow -->

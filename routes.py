@@ -224,3 +224,4 @@ def get_summary():
 # Correct category color default
 # Fix user registration validation
 # Add integration tests for routes
+# Add edge case tests

@@ -225,3 +225,4 @@ def get_summary():
 # Fix user registration validation
 # Add integration tests for routes
 # Add edge case tests
+# Add API documentation

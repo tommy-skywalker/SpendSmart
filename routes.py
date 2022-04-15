@@ -226,3 +226,4 @@ def get_summary():
 # Add integration tests for routes
 # Add edge case tests
 # Add API documentation
+# Update requirements.txt

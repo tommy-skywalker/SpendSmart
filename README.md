@@ -129,3 +129,5 @@ python app.py
 <!-- Test authentication flow -->
 
 <!-- Add deployment guide -->
+
+<!-- Document database schema -->

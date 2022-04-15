@@ -127,3 +127,5 @@ python app.py
 <!-- Fix failing tests -->
 
 <!-- Test authentication flow -->
+
+<!-- Add deployment guide -->

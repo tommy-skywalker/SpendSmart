@@ -54,3 +54,4 @@ class Config:
 # Add expense validation
 # Resolve database migration issue
 # Document authentication flow
+# Add usage examples

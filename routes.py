@@ -227,3 +227,4 @@ def get_summary():
 # Add edge case tests
 # Add API documentation
 # Update requirements.txt
+# Configure CORS settings

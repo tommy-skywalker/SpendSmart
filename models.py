@@ -156,3 +156,4 @@ class Budget(db.Model):
 # Add pagination to expense list
 # Improve code organization
 # Update environment variables
+# Add error handling middleware

@@ -228,3 +228,4 @@ def get_summary():
 # Add API documentation
 # Update requirements.txt
 # Configure CORS settings
+# Configure logging

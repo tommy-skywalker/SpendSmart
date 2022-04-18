@@ -108,3 +108,4 @@ def get_spending_trend(user_id, months=6):
 # Add API endpoint tests
 # Add development configuration
 # Update .gitignore
+# Add Docker configuration

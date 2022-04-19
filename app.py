@@ -83,3 +83,4 @@ if __name__ == '__main__':
 # Update README
 # Add code comments
 # Add production config
+# Add spending trends analysis

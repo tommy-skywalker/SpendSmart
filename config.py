@@ -55,3 +55,4 @@ class Config:
 # Resolve database migration issue
 # Document authentication flow
 # Add usage examples
+# Implement expense filtering

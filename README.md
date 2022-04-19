@@ -131,3 +131,5 @@ python app.py
 <!-- Add deployment guide -->
 
 <!-- Document database schema -->
+
+<!-- Add expense categories endpoint -->

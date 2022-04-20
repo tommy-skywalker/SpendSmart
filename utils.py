@@ -109,3 +109,4 @@ def get_spending_trend(user_id, months=6):
 # Add development configuration
 # Update .gitignore
 # Add Docker configuration
+# Add expense recurrence support

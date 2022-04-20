@@ -56,3 +56,4 @@ class Config:
 # Document authentication flow
 # Add usage examples
 # Implement expense filtering
+# Create budget vs actual comparison

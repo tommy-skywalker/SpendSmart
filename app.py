@@ -84,3 +84,4 @@ if __name__ == '__main__':
 # Add code comments
 # Add production config
 # Add spending trends analysis
+# Add expense reminders

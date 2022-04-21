@@ -229,3 +229,4 @@ def get_summary():
 # Update requirements.txt
 # Configure CORS settings
 # Configure logging
+# Create spending goals

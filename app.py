@@ -86,3 +86,4 @@ if __name__ == '__main__':
 # Add spending trends analysis
 # Add expense reminders
 # Add response pagination
+# Add filtering parameters

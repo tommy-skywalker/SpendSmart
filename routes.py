@@ -230,3 +230,4 @@ def get_summary():
 # Configure CORS settings
 # Configure logging
 # Create spending goals
+# Implement sorting options

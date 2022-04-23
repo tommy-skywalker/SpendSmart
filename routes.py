@@ -231,3 +231,4 @@ def get_summary():
 # Configure logging
 # Create spending goals
 # Implement sorting options
+# Improve error messages

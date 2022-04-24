@@ -133,3 +133,5 @@ python app.py
 <!-- Document database schema -->
 
 <!-- Add expense categories endpoint -->
+
+<!-- Add request validation -->

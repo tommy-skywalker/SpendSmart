@@ -135,3 +135,5 @@ python app.py
 <!-- Add expense categories endpoint -->
 
 <!-- Add request validation -->
+
+<!-- Implement caching -->

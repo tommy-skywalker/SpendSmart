@@ -58,3 +58,4 @@ class Config:
 # Implement expense filtering
 # Create budget vs actual comparison
 # Add expense attachments
+# Add database constraints

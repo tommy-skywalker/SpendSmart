@@ -114,3 +114,4 @@ def get_spending_trend(user_id, months=6):
 # Implement expense sharing
 # Improve API response structure
 # Add response compression
+# Add database indexes

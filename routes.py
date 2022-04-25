@@ -232,3 +232,4 @@ def get_summary():
 # Create spending goals
 # Implement sorting options
 # Improve error messages
+# Optimize expense queries

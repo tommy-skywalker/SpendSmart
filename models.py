@@ -158,3 +158,4 @@ class Budget(db.Model):
 # Update environment variables
 # Add error handling middleware
 # Optimize category queries
+# Add database migrations

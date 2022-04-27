@@ -159,3 +159,4 @@ class Budget(db.Model):
 # Add error handling middleware
 # Optimize category queries
 # Add database migrations
+# Improve data integrity

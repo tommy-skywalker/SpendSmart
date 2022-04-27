@@ -88,3 +88,4 @@ if __name__ == '__main__':
 # Add response pagination
 # Add filtering parameters
 # Implement soft deletes
+# Add password strength validation

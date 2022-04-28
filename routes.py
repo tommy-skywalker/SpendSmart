@@ -233,3 +233,4 @@ def get_summary():
 # Implement sorting options
 # Improve error messages
 # Optimize expense queries
+# Implement JWT refresh tokens

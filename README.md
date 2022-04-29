@@ -139,3 +139,5 @@ python app.py
 <!-- Implement caching -->
 
 <!-- Add audit logging -->
+
+<!-- Add CSRF protection -->

@@ -141,3 +141,5 @@ python app.py
 <!-- Add audit logging -->
 
 <!-- Add CSRF protection -->
+
+<!-- Implement secure password reset -->

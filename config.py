@@ -59,3 +59,4 @@ class Config:
 # Create budget vs actual comparison
 # Add expense attachments
 # Add database constraints
+# Add session management

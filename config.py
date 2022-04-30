@@ -61,3 +61,4 @@ class Config:
 # Add database constraints
 # Add session management
 # Optimize expense retrieval
+# Add database connection pooling

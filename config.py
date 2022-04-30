@@ -60,3 +60,4 @@ class Config:
 # Add expense attachments
 # Add database constraints
 # Add session management
+# Optimize expense retrieval

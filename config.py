@@ -62,3 +62,4 @@ class Config:
 # Add session management
 # Optimize expense retrieval
 # Add database connection pooling
+# Add lazy loading for relationships

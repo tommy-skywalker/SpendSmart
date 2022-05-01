@@ -115,3 +115,4 @@ def get_spending_trend(user_id, months=6):
 # Improve API response structure
 # Add response compression
 # Add database indexes
+# Implement query caching

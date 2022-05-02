@@ -235,3 +235,4 @@ def get_summary():
 # Optimize expense queries
 # Implement JWT refresh tokens
 # Improve input sanitization
+# Optimize budget calculations

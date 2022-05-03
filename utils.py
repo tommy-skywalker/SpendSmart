@@ -117,3 +117,4 @@ def get_spending_trend(user_id, months=6):
 # Add database indexes
 # Implement query caching
 # Optimize category loading
+# Implement recurring expenses

@@ -160,3 +160,4 @@ class Budget(db.Model):
 # Optimize category queries
 # Add database migrations
 # Improve data integrity
+# Add expense templates

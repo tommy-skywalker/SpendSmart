@@ -161,3 +161,4 @@ class Budget(db.Model):
 # Add database migrations
 # Improve data integrity
 # Add expense templates
+# Add expense splitting

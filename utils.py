@@ -119,3 +119,4 @@ def get_spending_trend(user_id, months=6):
 # Optimize category loading
 # Implement recurring expenses
 # Add data export
+# Refactor route handlers

@@ -64,3 +64,4 @@ class Config:
 # Add database connection pooling
 # Add lazy loading for relationships
 # Improve API response time
+# Add multi-currency support

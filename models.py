@@ -162,3 +162,4 @@ class Budget(db.Model):
 # Improve data integrity
 # Add expense templates
 # Add expense splitting
+# Create expense categories hierarchy

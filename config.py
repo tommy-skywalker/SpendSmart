@@ -65,3 +65,4 @@ class Config:
 # Add lazy loading for relationships
 # Improve API response time
 # Add multi-currency support
+# Add service layer

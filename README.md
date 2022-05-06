@@ -147,3 +147,5 @@ python app.py
 <!-- Create expense reports -->
 
 <!-- Extract business logic -->
+
+<!-- Improve code structure -->

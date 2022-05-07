@@ -236,3 +236,4 @@ def get_summary():
 # Implement JWT refresh tokens
 # Improve input sanitization
 # Optimize budget calculations
+# Refactor models

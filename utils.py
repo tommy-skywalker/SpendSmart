@@ -120,3 +120,4 @@ def get_spending_trend(user_id, months=6):
 # Implement recurring expenses
 # Add data export
 # Refactor route handlers
+# Add type hints

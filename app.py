@@ -93,3 +93,4 @@ if __name__ == '__main__':
 # Improve authentication security
 # Add background job processing
 # Implement expense import
+# Improve error handling

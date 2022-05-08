@@ -94,3 +94,4 @@ if __name__ == '__main__':
 # Add background job processing
 # Implement expense import
 # Improve error handling
+# Fix deprecated warnings

@@ -149,3 +149,5 @@ python app.py
 <!-- Extract business logic -->
 
 <!-- Improve code structure -->
+
+<!-- Update dependencies -->

@@ -163,3 +163,4 @@ class Budget(db.Model):
 # Add expense templates
 # Add expense splitting
 # Create expense categories hierarchy
+# Refactor utilities

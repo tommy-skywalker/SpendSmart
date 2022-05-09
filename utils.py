@@ -121,3 +121,4 @@ def get_spending_trend(user_id, months=6):
 # Add data export
 # Refactor route handlers
 # Add type hints
+# Improve code quality

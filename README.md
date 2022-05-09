@@ -151,3 +151,5 @@ python app.py
 <!-- Improve code structure -->
 
 <!-- Update dependencies -->
+
+<!-- Clean up unused code -->

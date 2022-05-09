@@ -66,3 +66,4 @@ class Config:
 # Improve API response time
 # Add multi-currency support
 # Add service layer
+# Update Flask version

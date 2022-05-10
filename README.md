@@ -153,3 +153,5 @@ python app.py
 <!-- Update dependencies -->
 
 <!-- Clean up unused code -->
+
+<!-- Add linting rules -->

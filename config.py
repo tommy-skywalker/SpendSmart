@@ -67,3 +67,4 @@ class Config:
 # Add multi-currency support
 # Add service layer
 # Update Flask version
+# Update documentation

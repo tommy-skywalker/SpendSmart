@@ -155,3 +155,5 @@ python app.py
 <!-- Clean up unused code -->
 
 <!-- Add linting rules -->
+
+<!-- Add Flask framework -->

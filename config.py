@@ -68,3 +68,4 @@ class Config:
 # Add service layer
 # Update Flask version
 # Update documentation
+# Configure database models

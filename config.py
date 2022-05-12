@@ -69,3 +69,4 @@ class Config:
 # Update Flask version
 # Update documentation
 # Configure database models
+# Add expense tracking models

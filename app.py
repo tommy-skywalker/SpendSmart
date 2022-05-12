@@ -95,3 +95,4 @@ if __name__ == '__main__':
 # Implement expense import
 # Improve error handling
 # Fix deprecated warnings
+# Set up authentication system

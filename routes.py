@@ -238,3 +238,4 @@ def get_summary():
 # Optimize budget calculations
 # Refactor models
 # Fix code style issues
+# Add category management

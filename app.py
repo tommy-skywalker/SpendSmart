@@ -96,3 +96,4 @@ if __name__ == '__main__':
 # Improve error handling
 # Fix deprecated warnings
 # Set up authentication system
+# Create expense CRUD operations

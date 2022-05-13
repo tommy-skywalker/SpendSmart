@@ -124,3 +124,4 @@ def get_spending_trend(user_id, months=6):
 # Improve code quality
 # Initial project setup
 # Implement user registration
+# Add login endpoint

@@ -157,3 +157,5 @@ python app.py
 <!-- Add linting rules -->
 
 <!-- Add Flask framework -->
+
+<!-- Add expense validation -->

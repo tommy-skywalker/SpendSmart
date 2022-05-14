@@ -165,3 +165,4 @@ class Budget(db.Model):
 # Create expense categories hierarchy
 # Refactor utilities
 # Implement budget tracking
+# Implement date filtering for expenses

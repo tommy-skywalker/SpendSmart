@@ -97,3 +97,4 @@ if __name__ == '__main__':
 # Fix deprecated warnings
 # Set up authentication system
 # Create expense CRUD operations
+# Add category color coding

@@ -239,3 +239,4 @@ def get_summary():
 # Refactor models
 # Fix code style issues
 # Add category management
+# Create expense search functionality

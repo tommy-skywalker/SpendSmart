@@ -125,3 +125,4 @@ def get_spending_trend(user_id, months=6):
 # Initial project setup
 # Implement user registration
 # Add login endpoint
+# Add budget period support

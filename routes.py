@@ -240,3 +240,4 @@ def get_summary():
 # Fix code style issues
 # Add category management
 # Create expense search functionality
+# Add monthly expense summary

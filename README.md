@@ -159,3 +159,5 @@ python app.py
 <!-- Add Flask framework -->
 
 <!-- Add expense validation -->
+
+<!-- Create category-wise spending report -->

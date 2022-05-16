@@ -98,3 +98,4 @@ if __name__ == '__main__':
 # Set up authentication system
 # Create expense CRUD operations
 # Add category color coding
+# Implement spending analytics

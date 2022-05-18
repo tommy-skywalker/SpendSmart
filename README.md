@@ -161,3 +161,5 @@ python app.py
 <!-- Add expense validation -->
 
 <!-- Create category-wise spending report -->
+
+<!-- Add input validation -->

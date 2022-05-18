@@ -71,3 +71,4 @@ class Config:
 # Configure database models
 # Add expense tracking models
 # Improve error handling
+# Optimize database queries

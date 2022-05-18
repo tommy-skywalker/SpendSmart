@@ -70,3 +70,4 @@ class Config:
 # Update documentation
 # Configure database models
 # Add expense tracking models
+# Improve error handling

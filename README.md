@@ -163,3 +163,5 @@ python app.py
 <!-- Create category-wise spending report -->
 
 <!-- Add input validation -->
+
+<!-- Improve API response format -->

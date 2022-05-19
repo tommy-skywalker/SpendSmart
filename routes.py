@@ -241,3 +241,4 @@ def get_summary():
 # Add category management
 # Create expense search functionality
 # Add monthly expense summary
+# Add request logging

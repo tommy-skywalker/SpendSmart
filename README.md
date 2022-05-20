@@ -165,3 +165,5 @@ python app.py
 <!-- Add input validation -->
 
 <!-- Improve API response format -->
+
+<!-- Improve code organization -->

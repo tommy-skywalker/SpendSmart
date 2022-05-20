@@ -242,3 +242,4 @@ def get_summary():
 # Create expense search functionality
 # Add monthly expense summary
 # Add request logging
+# Implement rate limiting

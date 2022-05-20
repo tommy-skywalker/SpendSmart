@@ -72,3 +72,4 @@ class Config:
 # Add expense tracking models
 # Improve error handling
 # Optimize database queries
+# Add API documentation

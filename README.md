@@ -167,3 +167,5 @@ python app.py
 <!-- Improve API response format -->
 
 <!-- Improve code organization -->
+
+<!-- Fix expense deletion bug -->

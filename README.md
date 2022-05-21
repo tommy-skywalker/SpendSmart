@@ -169,3 +169,5 @@ python app.py
 <!-- Improve code organization -->
 
 <!-- Fix expense deletion bug -->
+
+<!-- Resolve category assignment error -->

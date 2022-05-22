@@ -169,3 +169,4 @@ class Budget(db.Model):
 # Add expense export functionality
 # Add pagination to expense list
 # Fix date parsing issue
+# Fix timezone handling

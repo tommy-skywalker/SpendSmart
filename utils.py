@@ -127,3 +127,4 @@ def get_spending_trend(user_id, months=6):
 # Add login endpoint
 # Add budget period support
 # Implement budget alerts
+# Fix budget calculation

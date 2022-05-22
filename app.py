@@ -100,3 +100,4 @@ if __name__ == '__main__':
 # Add category color coding
 # Implement spending analytics
 # Refactor authentication logic
+# Correct authentication token expiry

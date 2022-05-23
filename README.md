@@ -171,3 +171,5 @@ python app.py
 <!-- Fix expense deletion bug -->
 
 <!-- Resolve category assignment error -->
+
+<!-- Fix expense amount validation -->

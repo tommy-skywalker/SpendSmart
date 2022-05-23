@@ -128,3 +128,4 @@ def get_spending_trend(user_id, months=6):
 # Add budget period support
 # Implement budget alerts
 # Fix budget calculation
+# Correct category color default

@@ -243,3 +243,4 @@ def get_summary():
 # Add monthly expense summary
 # Add request logging
 # Implement rate limiting
+# Add unit tests for models

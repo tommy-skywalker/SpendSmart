@@ -173,3 +173,5 @@ python app.py
 <!-- Resolve category assignment error -->
 
 <!-- Fix expense amount validation -->
+
+<!-- Add integration tests for routes -->

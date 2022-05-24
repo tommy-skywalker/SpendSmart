@@ -129,3 +129,4 @@ def get_spending_trend(user_id, months=6):
 # Implement budget alerts
 # Fix budget calculation
 # Correct category color default
+# Fix user registration validation

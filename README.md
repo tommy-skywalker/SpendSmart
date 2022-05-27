@@ -175,3 +175,5 @@ python app.py
 <!-- Fix expense amount validation -->
 
 <!-- Add integration tests for routes -->
+
+<!-- Document authentication flow -->

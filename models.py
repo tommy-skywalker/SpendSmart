@@ -172,3 +172,4 @@ class Budget(db.Model):
 # Fix timezone handling
 # Add API endpoint tests
 # Update README
+# Add API documentation

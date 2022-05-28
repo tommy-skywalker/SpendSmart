@@ -179,3 +179,5 @@ python app.py
 <!-- Document authentication flow -->
 
 <!-- Add code comments -->
+
+<!-- Add deployment guide -->

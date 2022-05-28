@@ -104,3 +104,4 @@ if __name__ == '__main__':
 # Resolve database migration issue
 # Fix failing tests
 # Test authentication flow
+# Update requirements.txt

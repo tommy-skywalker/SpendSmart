@@ -177,3 +177,5 @@ python app.py
 <!-- Add integration tests for routes -->
 
 <!-- Document authentication flow -->
+
+<!-- Add code comments -->

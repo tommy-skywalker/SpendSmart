@@ -74,3 +74,4 @@ class Config:
 # Optimize database queries
 # Add API documentation
 # Document database schema
+# Update environment variables

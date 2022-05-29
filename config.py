@@ -73,3 +73,4 @@ class Config:
 # Improve error handling
 # Optimize database queries
 # Add API documentation
+# Document database schema

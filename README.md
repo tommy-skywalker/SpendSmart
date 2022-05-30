@@ -181,3 +181,5 @@ python app.py
 <!-- Add code comments -->
 
 <!-- Add deployment guide -->
+
+<!-- Add development configuration -->

@@ -75,3 +75,4 @@ class Config:
 # Add API documentation
 # Document database schema
 # Update environment variables
+# Configure CORS settings

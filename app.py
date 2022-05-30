@@ -105,3 +105,4 @@ if __name__ == '__main__':
 # Fix failing tests
 # Test authentication flow
 # Update requirements.txt
+# Add production config

@@ -106,3 +106,4 @@ if __name__ == '__main__':
 # Test authentication flow
 # Update requirements.txt
 # Add production config
+# Add Docker configuration

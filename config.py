@@ -76,3 +76,4 @@ class Config:
 # Document database schema
 # Update environment variables
 # Configure CORS settings
+# Update .gitignore

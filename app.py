@@ -107,3 +107,4 @@ if __name__ == '__main__':
 # Update requirements.txt
 # Add production config
 # Add Docker configuration
+# Add error handling middleware

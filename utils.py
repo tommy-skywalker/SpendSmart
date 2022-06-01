@@ -132,3 +132,4 @@ def get_spending_trend(user_id, months=6):
 # Fix user registration validation
 # Improve test coverage
 # Add test fixtures
+# Implement expense filtering

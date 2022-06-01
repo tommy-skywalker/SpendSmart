@@ -108,3 +108,4 @@ if __name__ == '__main__':
 # Add production config
 # Add Docker configuration
 # Add error handling middleware
+# Add expense categories endpoint

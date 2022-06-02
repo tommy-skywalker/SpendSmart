@@ -183,3 +183,5 @@ python app.py
 <!-- Add deployment guide -->
 
 <!-- Add development configuration -->
+
+<!-- Add expense recurrence support -->

@@ -77,3 +77,4 @@ class Config:
 # Update environment variables
 # Configure CORS settings
 # Update .gitignore
+# Add spending trends analysis

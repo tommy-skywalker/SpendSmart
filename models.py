@@ -173,3 +173,4 @@ class Budget(db.Model):
 # Add API endpoint tests
 # Update README
 # Add API documentation
+# Add expense attachments

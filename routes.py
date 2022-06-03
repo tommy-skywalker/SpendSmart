@@ -248,3 +248,4 @@ def get_summary():
 # Add usage examples
 # Configure logging
 # Create budget vs actual comparison
+# Implement expense tags

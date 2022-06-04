@@ -110,3 +110,4 @@ if __name__ == '__main__':
 # Add error handling middleware
 # Add expense categories endpoint
 # Add expense reminders
+# Implement expense sharing

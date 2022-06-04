@@ -111,3 +111,4 @@ if __name__ == '__main__':
 # Add expense categories endpoint
 # Add expense reminders
 # Implement expense sharing
+# Improve API response structure

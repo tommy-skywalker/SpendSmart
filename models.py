@@ -174,3 +174,4 @@ class Budget(db.Model):
 # Update README
 # Add API documentation
 # Add expense attachments
+# Add filtering parameters

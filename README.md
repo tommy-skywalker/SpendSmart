@@ -187,3 +187,5 @@ python app.py
 <!-- Add expense recurrence support -->
 
 <!-- Improve error messages -->
+
+<!-- Add request validation -->

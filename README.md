@@ -185,3 +185,5 @@ python app.py
 <!-- Add development configuration -->
 
 <!-- Add expense recurrence support -->
+
+<!-- Improve error messages -->

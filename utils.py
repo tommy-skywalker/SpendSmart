@@ -134,3 +134,4 @@ def get_spending_trend(user_id, months=6):
 # Add test fixtures
 # Implement expense filtering
 # Implement sorting options
+# Implement caching

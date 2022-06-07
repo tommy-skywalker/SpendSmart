@@ -189,3 +189,5 @@ python app.py
 <!-- Improve error messages -->
 
 <!-- Add request validation -->
+
+<!-- Add response compression -->

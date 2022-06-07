@@ -114,3 +114,4 @@ if __name__ == '__main__':
 # Improve API response structure
 # Add response pagination
 # Add database indexes
+# Optimize expense queries

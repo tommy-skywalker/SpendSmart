@@ -250,3 +250,4 @@ def get_summary():
 # Create budget vs actual comparison
 # Implement expense tags
 # Create spending goals
+# Implement soft deletes

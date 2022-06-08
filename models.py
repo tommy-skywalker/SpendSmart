@@ -175,3 +175,4 @@ class Budget(db.Model):
 # Add API documentation
 # Add expense attachments
 # Add filtering parameters
+# Add database constraints

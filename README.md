@@ -191,3 +191,5 @@ python app.py
 <!-- Add request validation -->
 
 <!-- Add response compression -->
+
+<!-- Improve data integrity -->

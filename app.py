@@ -116,3 +116,4 @@ if __name__ == '__main__':
 # Add database indexes
 # Optimize expense queries
 # Add audit logging
+# Add database migrations

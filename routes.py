@@ -251,3 +251,4 @@ def get_summary():
 # Implement expense tags
 # Create spending goals
 # Implement soft deletes
+# Add password strength validation

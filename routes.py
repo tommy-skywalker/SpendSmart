@@ -252,3 +252,4 @@ def get_summary():
 # Create spending goals
 # Implement soft deletes
 # Add password strength validation
+# Add rate limiting

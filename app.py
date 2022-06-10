@@ -117,3 +117,4 @@ if __name__ == '__main__':
 # Optimize expense queries
 # Add audit logging
 # Add database migrations
+# Implement JWT refresh tokens

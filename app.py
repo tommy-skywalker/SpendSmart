@@ -118,3 +118,4 @@ if __name__ == '__main__':
 # Add audit logging
 # Add database migrations
 # Implement JWT refresh tokens
+# Implement secure password reset

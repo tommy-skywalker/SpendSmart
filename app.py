@@ -119,3 +119,4 @@ if __name__ == '__main__':
 # Add database migrations
 # Implement JWT refresh tokens
 # Implement secure password reset
+# Add session management

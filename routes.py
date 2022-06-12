@@ -253,3 +253,4 @@ def get_summary():
 # Implement soft deletes
 # Add password strength validation
 # Add rate limiting
+# Improve authentication security

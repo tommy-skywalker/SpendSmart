@@ -177,3 +177,4 @@ class Budget(db.Model):
 # Add filtering parameters
 # Add database constraints
 # Improve input sanitization
+# Optimize expense retrieval

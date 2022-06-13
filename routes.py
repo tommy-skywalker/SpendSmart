@@ -254,3 +254,4 @@ def get_summary():
 # Add password strength validation
 # Add rate limiting
 # Improve authentication security
+# Optimize category loading

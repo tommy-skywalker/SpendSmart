@@ -78,3 +78,4 @@ class Config:
 # Configure CORS settings
 # Update .gitignore
 # Add spending trends analysis
+# Add database connection pooling

@@ -120,3 +120,4 @@ if __name__ == '__main__':
 # Implement JWT refresh tokens
 # Implement secure password reset
 # Add session management
+# Implement query caching

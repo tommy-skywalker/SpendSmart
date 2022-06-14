@@ -193,3 +193,5 @@ python app.py
 <!-- Add response compression -->
 
 <!-- Improve data integrity -->
+
+<!-- Improve API response time -->

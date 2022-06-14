@@ -137,3 +137,4 @@ def get_spending_trend(user_id, months=6):
 # Implement caching
 # Optimize category queries
 # Add CSRF protection
+# Optimize budget calculations

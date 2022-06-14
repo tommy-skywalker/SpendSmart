@@ -255,3 +255,4 @@ def get_summary():
 # Add rate limiting
 # Improve authentication security
 # Optimize category loading
+# Add lazy loading for relationships

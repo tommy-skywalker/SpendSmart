@@ -79,3 +79,4 @@ class Config:
 # Update .gitignore
 # Add spending trends analysis
 # Add database connection pooling
+# Add background job processing

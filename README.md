@@ -195,3 +195,5 @@ python app.py
 <!-- Improve data integrity -->
 
 <!-- Improve API response time -->
+
+<!-- Add expense splitting -->

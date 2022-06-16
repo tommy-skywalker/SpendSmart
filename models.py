@@ -179,3 +179,4 @@ class Budget(db.Model):
 # Improve input sanitization
 # Optimize expense retrieval
 # Implement recurring expenses
+# Add data export

@@ -121,3 +121,4 @@ if __name__ == '__main__':
 # Implement secure password reset
 # Add session management
 # Implement query caching
+# Add multi-currency support

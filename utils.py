@@ -139,3 +139,4 @@ def get_spending_trend(user_id, months=6):
 # Add CSRF protection
 # Optimize budget calculations
 # Add expense templates
+# Implement expense import

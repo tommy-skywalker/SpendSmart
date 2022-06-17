@@ -140,3 +140,4 @@ def get_spending_trend(user_id, months=6):
 # Optimize budget calculations
 # Add expense templates
 # Implement expense import
+# Create expense categories hierarchy

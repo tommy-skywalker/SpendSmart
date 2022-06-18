@@ -141,3 +141,4 @@ def get_spending_trend(user_id, months=6):
 # Add expense templates
 # Implement expense import
 # Create expense categories hierarchy
+# Refactor route handlers

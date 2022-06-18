@@ -197,3 +197,5 @@ python app.py
 <!-- Improve API response time -->
 
 <!-- Add expense splitting -->
+
+<!-- Extract business logic -->

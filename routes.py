@@ -257,3 +257,4 @@ def get_summary():
 # Optimize category loading
 # Add lazy loading for relationships
 # Create expense reports
+# Improve code structure

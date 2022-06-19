@@ -122,3 +122,4 @@ if __name__ == '__main__':
 # Add session management
 # Implement query caching
 # Add multi-currency support
+# Improve error handling

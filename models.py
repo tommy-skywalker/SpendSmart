@@ -180,3 +180,4 @@ class Budget(db.Model):
 # Optimize expense retrieval
 # Implement recurring expenses
 # Add data export
+# Add service layer

@@ -80,3 +80,4 @@ class Config:
 # Add spending trends analysis
 # Add database connection pooling
 # Add background job processing
+# Add type hints

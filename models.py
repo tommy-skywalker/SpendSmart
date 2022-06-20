@@ -181,3 +181,4 @@ class Budget(db.Model):
 # Implement recurring expenses
 # Add data export
 # Add service layer
+# Refactor utilities

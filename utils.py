@@ -143,3 +143,4 @@ def get_spending_trend(user_id, months=6):
 # Create expense categories hierarchy
 # Refactor route handlers
 # Refactor models
+# Fix deprecated warnings

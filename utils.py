@@ -144,3 +144,4 @@ def get_spending_trend(user_id, months=6):
 # Refactor route handlers
 # Refactor models
 # Fix deprecated warnings
+# Clean up unused code

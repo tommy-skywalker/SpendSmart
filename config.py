@@ -81,3 +81,4 @@ class Config:
 # Add database connection pooling
 # Add background job processing
 # Add type hints
+# Update Flask version

@@ -145,3 +145,4 @@ def get_spending_trend(user_id, months=6):
 # Refactor models
 # Fix deprecated warnings
 # Clean up unused code
+# Add linting rules

@@ -199,3 +199,5 @@ python app.py
 <!-- Add expense splitting -->
 
 <!-- Extract business logic -->
+
+<!-- Update documentation -->

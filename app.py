@@ -123,3 +123,4 @@ if __name__ == '__main__':
 # Implement query caching
 # Add multi-currency support
 # Improve error handling
+# Initial project setup

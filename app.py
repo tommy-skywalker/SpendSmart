@@ -124,3 +124,4 @@ if __name__ == '__main__':
 # Add multi-currency support
 # Improve error handling
 # Initial project setup
+# Add Flask framework

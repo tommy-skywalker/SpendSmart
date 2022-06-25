@@ -259,3 +259,4 @@ def get_summary():
 # Create expense reports
 # Improve code structure
 # Update dependencies
+# Set up authentication system

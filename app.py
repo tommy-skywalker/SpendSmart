@@ -125,3 +125,4 @@ if __name__ == '__main__':
 # Improve error handling
 # Initial project setup
 # Add Flask framework
+# Configure database models

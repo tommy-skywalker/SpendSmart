@@ -201,3 +201,5 @@ python app.py
 <!-- Extract business logic -->
 
 <!-- Update documentation -->
+
+<!-- Add expense tracking models -->

@@ -83,3 +83,4 @@ class Config:
 # Add type hints
 # Update Flask version
 # Improve code quality
+# Implement user registration

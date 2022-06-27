@@ -203,3 +203,5 @@ python app.py
 <!-- Update documentation -->
 
 <!-- Add expense tracking models -->
+
+<!-- Create expense CRUD operations -->

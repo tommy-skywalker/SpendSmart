@@ -260,3 +260,4 @@ def get_summary():
 # Improve code structure
 # Update dependencies
 # Set up authentication system
+# Add category management

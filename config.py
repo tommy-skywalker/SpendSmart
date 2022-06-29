@@ -84,3 +84,4 @@ class Config:
 # Update Flask version
 # Improve code quality
 # Implement user registration
+# Implement date filtering for expenses

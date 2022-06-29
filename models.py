@@ -183,3 +183,4 @@ class Budget(db.Model):
 # Add service layer
 # Refactor utilities
 # Fix code style issues
+# Add expense validation

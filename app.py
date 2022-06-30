@@ -126,3 +126,4 @@ if __name__ == '__main__':
 # Initial project setup
 # Add Flask framework
 # Configure database models
+# Add category color coding

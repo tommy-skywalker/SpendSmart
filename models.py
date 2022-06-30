@@ -184,3 +184,4 @@ class Budget(db.Model):
 # Refactor utilities
 # Fix code style issues
 # Add expense validation
+# Create expense search functionality

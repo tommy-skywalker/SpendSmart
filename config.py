@@ -85,3 +85,4 @@ class Config:
 # Improve code quality
 # Implement user registration
 # Implement date filtering for expenses
+# Implement spending analytics

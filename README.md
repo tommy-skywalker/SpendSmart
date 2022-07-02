@@ -209,3 +209,5 @@ python app.py
 <!-- Implement budget tracking -->
 
 <!-- Add monthly expense summary -->
+
+<!-- Create category-wise spending report -->

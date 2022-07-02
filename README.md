@@ -207,3 +207,5 @@ python app.py
 <!-- Create expense CRUD operations -->
 
 <!-- Implement budget tracking -->
+
+<!-- Add monthly expense summary -->

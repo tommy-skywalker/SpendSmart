@@ -147,3 +147,4 @@ def get_spending_trend(user_id, months=6):
 # Clean up unused code
 # Add linting rules
 # Add login endpoint
+# Improve error handling

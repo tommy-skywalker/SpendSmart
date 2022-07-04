@@ -86,3 +86,4 @@ class Config:
 # Implement user registration
 # Implement date filtering for expenses
 # Implement spending analytics
+# Refactor authentication logic

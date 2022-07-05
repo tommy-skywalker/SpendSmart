@@ -148,3 +148,4 @@ def get_spending_trend(user_id, months=6):
 # Add linting rules
 # Add login endpoint
 # Improve error handling
+# Optimize database queries

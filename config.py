@@ -87,3 +87,4 @@ class Config:
 # Implement date filtering for expenses
 # Implement spending analytics
 # Refactor authentication logic
+# Add input validation

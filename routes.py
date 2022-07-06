@@ -261,3 +261,4 @@ def get_summary():
 # Update dependencies
 # Set up authentication system
 # Add category management
+# Add pagination to expense list

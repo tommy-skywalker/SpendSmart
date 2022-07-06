@@ -262,3 +262,4 @@ def get_summary():
 # Set up authentication system
 # Add category management
 # Add pagination to expense list
+# Improve API response format

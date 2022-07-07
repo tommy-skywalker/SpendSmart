@@ -263,3 +263,4 @@ def get_summary():
 # Add category management
 # Add pagination to expense list
 # Improve API response format
+# Implement rate limiting

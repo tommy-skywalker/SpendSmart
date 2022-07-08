@@ -150,3 +150,4 @@ def get_spending_trend(user_id, months=6):
 # Improve error handling
 # Optimize database queries
 # Add request logging
+# Improve code organization

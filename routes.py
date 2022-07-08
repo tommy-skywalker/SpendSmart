@@ -264,3 +264,4 @@ def get_summary():
 # Add pagination to expense list
 # Improve API response format
 # Implement rate limiting
+# Add API documentation

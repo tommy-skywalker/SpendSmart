@@ -186,3 +186,4 @@ class Budget(db.Model):
 # Add expense validation
 # Create expense search functionality
 # Add budget period support
+# Fix expense deletion bug

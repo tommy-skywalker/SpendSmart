@@ -266,3 +266,4 @@ def get_summary():
 # Implement rate limiting
 # Add API documentation
 # Fix date parsing issue
+# Resolve category assignment error

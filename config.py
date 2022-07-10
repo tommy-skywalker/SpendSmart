@@ -88,3 +88,4 @@ class Config:
 # Implement spending analytics
 # Refactor authentication logic
 # Add input validation
+# Fix budget calculation

@@ -128,3 +128,4 @@ if __name__ == '__main__':
 # Configure database models
 # Add category color coding
 # Add expense export functionality
+# Correct authentication token expiry

@@ -187,3 +187,4 @@ class Budget(db.Model):
 # Create expense search functionality
 # Add budget period support
 # Fix expense deletion bug
+# Fix timezone handling

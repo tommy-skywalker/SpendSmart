@@ -129,3 +129,4 @@ if __name__ == '__main__':
 # Add category color coding
 # Add expense export functionality
 # Correct authentication token expiry
+# Resolve database migration issue

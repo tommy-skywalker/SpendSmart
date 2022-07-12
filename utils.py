@@ -151,3 +151,4 @@ def get_spending_trend(user_id, months=6):
 # Optimize database queries
 # Add request logging
 # Improve code organization
+# Fix expense amount validation

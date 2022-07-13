@@ -213,3 +213,5 @@ python app.py
 <!-- Create category-wise spending report -->
 
 <!-- Implement budget alerts -->
+
+<!-- Fix user registration validation -->

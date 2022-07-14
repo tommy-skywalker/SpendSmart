@@ -217,3 +217,5 @@ python app.py
 <!-- Fix user registration validation -->
 
 <!-- Add unit tests for models -->
+
+<!-- Add integration tests for routes -->

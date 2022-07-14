@@ -215,3 +215,5 @@ python app.py
 <!-- Implement budget alerts -->
 
 <!-- Fix user registration validation -->
+
+<!-- Add unit tests for models -->

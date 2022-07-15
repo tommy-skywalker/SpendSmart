@@ -130,3 +130,4 @@ if __name__ == '__main__':
 # Add expense export functionality
 # Correct authentication token expiry
 # Resolve database migration issue
+# Add test fixtures

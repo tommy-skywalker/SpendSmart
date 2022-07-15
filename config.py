@@ -89,3 +89,4 @@ class Config:
 # Refactor authentication logic
 # Add input validation
 # Fix budget calculation
+# Improve test coverage

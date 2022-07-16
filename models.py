@@ -188,3 +188,4 @@ class Budget(db.Model):
 # Add budget period support
 # Fix expense deletion bug
 # Fix timezone handling
+# Fix failing tests

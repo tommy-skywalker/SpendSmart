@@ -269,3 +269,4 @@ def get_summary():
 # Resolve category assignment error
 # Correct category color default
 # Add API endpoint tests
+# Test authentication flow

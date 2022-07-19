@@ -132,3 +132,4 @@ if __name__ == '__main__':
 # Resolve database migration issue
 # Add test fixtures
 # Add edge case tests
+# Document authentication flow

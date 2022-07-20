@@ -191,3 +191,4 @@ class Budget(db.Model):
 # Fix failing tests
 # Add API documentation
 # Add code comments
+# Update requirements.txt

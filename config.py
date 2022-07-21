@@ -91,3 +91,4 @@ class Config:
 # Fix budget calculation
 # Improve test coverage
 # Update README
+# Document database schema

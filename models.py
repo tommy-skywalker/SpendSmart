@@ -192,3 +192,4 @@ class Budget(db.Model):
 # Add API documentation
 # Add code comments
 # Update requirements.txt
+# Add usage examples

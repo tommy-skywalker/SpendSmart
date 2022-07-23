@@ -193,3 +193,4 @@ class Budget(db.Model):
 # Add code comments
 # Update requirements.txt
 # Add usage examples
+# Add production config

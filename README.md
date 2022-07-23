@@ -221,3 +221,5 @@ python app.py
 <!-- Add integration tests for routes -->
 
 <!-- Add development configuration -->
+
+<!-- Configure CORS settings -->

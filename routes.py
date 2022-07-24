@@ -270,3 +270,4 @@ def get_summary():
 # Correct category color default
 # Add API endpoint tests
 # Test authentication flow
+# Add Docker configuration

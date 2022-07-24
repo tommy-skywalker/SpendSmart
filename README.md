@@ -223,3 +223,5 @@ python app.py
 <!-- Add development configuration -->
 
 <!-- Configure CORS settings -->
+
+<!-- Update .gitignore -->

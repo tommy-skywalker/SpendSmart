@@ -134,3 +134,4 @@ if __name__ == '__main__':
 # Add edge case tests
 # Document authentication flow
 # Add deployment guide
+# Configure logging

@@ -153,3 +153,4 @@ def get_spending_trend(user_id, months=6):
 # Improve code organization
 # Fix expense amount validation
 # Update environment variables
+# Add error handling middleware

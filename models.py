@@ -194,3 +194,4 @@ class Budget(db.Model):
 # Update requirements.txt
 # Add usage examples
 # Add production config
+# Add expense categories endpoint

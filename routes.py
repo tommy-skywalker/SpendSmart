@@ -271,3 +271,4 @@ def get_summary():
 # Add API endpoint tests
 # Test authentication flow
 # Add Docker configuration
+# Implement expense filtering

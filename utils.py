@@ -155,3 +155,4 @@ def get_spending_trend(user_id, months=6):
 # Update environment variables
 # Add error handling middleware
 # Create budget vs actual comparison
+# Implement expense tags

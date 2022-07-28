@@ -135,3 +135,4 @@ if __name__ == '__main__':
 # Document authentication flow
 # Add deployment guide
 # Configure logging
+# Add expense recurrence support

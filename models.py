@@ -196,3 +196,4 @@ class Budget(db.Model):
 # Add production config
 # Add expense categories endpoint
 # Add spending trends analysis
+# Add expense attachments

@@ -136,3 +136,4 @@ if __name__ == '__main__':
 # Add deployment guide
 # Configure logging
 # Add expense recurrence support
+# Create spending goals

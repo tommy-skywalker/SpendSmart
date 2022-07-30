@@ -272,3 +272,4 @@ def get_summary():
 # Test authentication flow
 # Add Docker configuration
 # Implement expense filtering
+# Implement expense sharing

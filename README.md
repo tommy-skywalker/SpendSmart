@@ -225,3 +225,5 @@ python app.py
 <!-- Configure CORS settings -->
 
 <!-- Update .gitignore -->
+
+<!-- Add expense reminders -->

@@ -159,3 +159,4 @@ def get_spending_trend(user_id, months=6):
 # Improve API response structure
 # Add response pagination
 # Implement sorting options
+# Add filtering parameters

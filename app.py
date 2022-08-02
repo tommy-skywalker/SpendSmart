@@ -137,3 +137,4 @@ if __name__ == '__main__':
 # Configure logging
 # Add expense recurrence support
 # Create spending goals
+# Add request validation

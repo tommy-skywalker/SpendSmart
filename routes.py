@@ -273,3 +273,4 @@ def get_summary():
 # Add Docker configuration
 # Implement expense filtering
 # Implement expense sharing
+# Implement caching

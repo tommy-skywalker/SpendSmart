@@ -274,3 +274,4 @@ def get_summary():
 # Implement expense filtering
 # Implement expense sharing
 # Implement caching
+# Add response compression

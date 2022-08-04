@@ -162,3 +162,4 @@ def get_spending_trend(user_id, months=6):
 # Add filtering parameters
 # Improve error messages
 # Add database indexes
+# Optimize expense queries

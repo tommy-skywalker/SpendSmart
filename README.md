@@ -227,3 +227,5 @@ python app.py
 <!-- Update .gitignore -->
 
 <!-- Add expense reminders -->
+
+<!-- Add database constraints -->

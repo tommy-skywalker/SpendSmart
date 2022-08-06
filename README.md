@@ -229,3 +229,5 @@ python app.py
 <!-- Add expense reminders -->
 
 <!-- Add database constraints -->
+
+<!-- Optimize category queries -->

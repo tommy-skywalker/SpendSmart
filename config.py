@@ -92,3 +92,4 @@ class Config:
 # Improve test coverage
 # Update README
 # Document database schema
+# Add database migrations

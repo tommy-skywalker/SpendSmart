@@ -231,3 +231,5 @@ python app.py
 <!-- Add database constraints -->
 
 <!-- Optimize category queries -->
+
+<!-- Implement JWT refresh tokens -->

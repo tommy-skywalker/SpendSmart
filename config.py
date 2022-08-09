@@ -93,3 +93,4 @@ class Config:
 # Update README
 # Document database schema
 # Add database migrations
+# Add rate limiting

@@ -278,3 +278,4 @@ def get_summary():
 # Improve data integrity
 # Add password strength validation
 # Improve input sanitization
+# Add CSRF protection

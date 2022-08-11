@@ -197,3 +197,4 @@ class Budget(db.Model):
 # Add expense categories endpoint
 # Add spending trends analysis
 # Add expense attachments
+# Add session management

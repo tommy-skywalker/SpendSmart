@@ -280,3 +280,4 @@ def get_summary():
 # Improve input sanitization
 # Add CSRF protection
 # Improve authentication security
+# Optimize expense retrieval

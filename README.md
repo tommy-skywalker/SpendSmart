@@ -233,3 +233,5 @@ python app.py
 <!-- Optimize category queries -->
 
 <!-- Implement JWT refresh tokens -->
+
+<!-- Add database connection pooling -->

@@ -138,3 +138,4 @@ if __name__ == '__main__':
 # Add expense recurrence support
 # Create spending goals
 # Add request validation
+# Optimize category loading

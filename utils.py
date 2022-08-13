@@ -166,3 +166,4 @@ def get_spending_trend(user_id, months=6):
 # Implement soft deletes
 # Add audit logging
 # Implement secure password reset
+# Implement query caching

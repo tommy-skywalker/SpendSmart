@@ -235,3 +235,5 @@ python app.py
 <!-- Implement JWT refresh tokens -->
 
 <!-- Add database connection pooling -->
+
+<!-- Improve API response time -->

@@ -94,3 +94,4 @@ class Config:
 # Document database schema
 # Add database migrations
 # Add rate limiting
+# Add lazy loading for relationships

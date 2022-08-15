@@ -139,3 +139,4 @@ if __name__ == '__main__':
 # Create spending goals
 # Add request validation
 # Optimize category loading
+# Optimize budget calculations

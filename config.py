@@ -95,3 +95,4 @@ class Config:
 # Add database migrations
 # Add rate limiting
 # Add lazy loading for relationships
+# Add expense templates

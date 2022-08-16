@@ -281,3 +281,4 @@ def get_summary():
 # Add CSRF protection
 # Improve authentication security
 # Optimize expense retrieval
+# Implement recurring expenses

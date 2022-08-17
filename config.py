@@ -96,3 +96,4 @@ class Config:
 # Add rate limiting
 # Add lazy loading for relationships
 # Add expense templates
+# Add expense splitting

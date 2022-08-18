@@ -140,3 +140,4 @@ if __name__ == '__main__':
 # Add request validation
 # Optimize category loading
 # Optimize budget calculations
+# Add data export

@@ -141,3 +141,4 @@ if __name__ == '__main__':
 # Optimize category loading
 # Optimize budget calculations
 # Add data export
+# Implement expense import

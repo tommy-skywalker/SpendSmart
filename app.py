@@ -142,3 +142,4 @@ if __name__ == '__main__':
 # Optimize budget calculations
 # Add data export
 # Implement expense import
+# Create expense categories hierarchy

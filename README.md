@@ -239,3 +239,5 @@ python app.py
 <!-- Improve API response time -->
 
 <!-- Create expense reports -->
+
+<!-- Add multi-currency support -->

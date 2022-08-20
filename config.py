@@ -97,3 +97,4 @@ class Config:
 # Add lazy loading for relationships
 # Add expense templates
 # Add expense splitting
+# Refactor route handlers

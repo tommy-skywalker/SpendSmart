@@ -282,3 +282,4 @@ def get_summary():
 # Improve authentication security
 # Optimize expense retrieval
 # Implement recurring expenses
+# Improve code structure

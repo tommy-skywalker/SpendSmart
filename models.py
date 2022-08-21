@@ -198,3 +198,4 @@ class Budget(db.Model):
 # Add spending trends analysis
 # Add expense attachments
 # Add session management
+# Add service layer

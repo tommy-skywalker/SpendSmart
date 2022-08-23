@@ -241,3 +241,5 @@ python app.py
 <!-- Create expense reports -->
 
 <!-- Add multi-currency support -->
+
+<!-- Add type hints -->

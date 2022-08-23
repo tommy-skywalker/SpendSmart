@@ -171,3 +171,4 @@ def get_spending_trend(user_id, months=6):
 # Extract business logic
 # Refactor models
 # Improve error handling
+# Refactor utilities

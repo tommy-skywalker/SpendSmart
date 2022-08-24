@@ -143,3 +143,4 @@ if __name__ == '__main__':
 # Add data export
 # Implement expense import
 # Create expense categories hierarchy
+# Update dependencies

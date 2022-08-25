@@ -245,3 +245,5 @@ python app.py
 <!-- Add type hints -->
 
 <!-- Update Flask version -->
+
+<!-- Clean up unused code -->

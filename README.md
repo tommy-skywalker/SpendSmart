@@ -243,3 +243,5 @@ python app.py
 <!-- Add multi-currency support -->
 
 <!-- Add type hints -->
+
+<!-- Update Flask version -->

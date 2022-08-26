@@ -145,3 +145,4 @@ if __name__ == '__main__':
 # Create expense categories hierarchy
 # Update dependencies
 # Fix deprecated warnings
+# Add linting rules

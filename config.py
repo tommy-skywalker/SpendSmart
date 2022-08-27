@@ -98,3 +98,4 @@ class Config:
 # Add expense templates
 # Add expense splitting
 # Refactor route handlers
+# Fix code style issues

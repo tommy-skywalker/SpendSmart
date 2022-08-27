@@ -199,3 +199,4 @@ class Budget(db.Model):
 # Add expense attachments
 # Add session management
 # Add service layer
+# Update documentation

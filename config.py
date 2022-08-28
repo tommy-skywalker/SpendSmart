@@ -99,3 +99,4 @@ class Config:
 # Add expense splitting
 # Refactor route handlers
 # Fix code style issues
+# Initial project setup

@@ -284,3 +284,4 @@ def get_summary():
 # Implement recurring expenses
 # Improve code structure
 # Add Flask framework
+# Configure database models

@@ -146,3 +146,4 @@ if __name__ == '__main__':
 # Update dependencies
 # Fix deprecated warnings
 # Add linting rules
+# Set up authentication system

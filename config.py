@@ -100,3 +100,4 @@ class Config:
 # Refactor route handlers
 # Fix code style issues
 # Initial project setup
+# Implement user registration

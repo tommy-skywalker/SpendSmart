@@ -285,3 +285,4 @@ def get_summary():
 # Improve code structure
 # Add Flask framework
 # Configure database models
+# Add expense tracking models

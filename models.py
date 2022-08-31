@@ -200,3 +200,4 @@ class Budget(db.Model):
 # Add session management
 # Add service layer
 # Update documentation
+# Create expense CRUD operations

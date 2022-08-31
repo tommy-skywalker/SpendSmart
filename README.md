@@ -247,3 +247,5 @@ python app.py
 <!-- Update Flask version -->
 
 <!-- Clean up unused code -->
+
+<!-- Add login endpoint -->

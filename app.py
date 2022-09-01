@@ -147,3 +147,4 @@ if __name__ == '__main__':
 # Fix deprecated warnings
 # Add linting rules
 # Set up authentication system
+# Add category management

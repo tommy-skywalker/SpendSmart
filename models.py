@@ -201,3 +201,4 @@ class Budget(db.Model):
 # Add service layer
 # Update documentation
 # Create expense CRUD operations
+# Implement date filtering for expenses

@@ -174,3 +174,4 @@ def get_spending_trend(user_id, months=6):
 # Refactor utilities
 # Improve code quality
 # Add expense validation
+# Create expense search functionality

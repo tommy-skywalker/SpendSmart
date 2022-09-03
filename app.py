@@ -148,3 +148,4 @@ if __name__ == '__main__':
 # Add linting rules
 # Set up authentication system
 # Add category management
+# Add category color coding

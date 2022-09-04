@@ -149,3 +149,4 @@ if __name__ == '__main__':
 # Set up authentication system
 # Add category management
 # Add category color coding
+# Add budget period support

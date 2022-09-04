@@ -202,3 +202,4 @@ class Budget(db.Model):
 # Update documentation
 # Create expense CRUD operations
 # Implement date filtering for expenses
+# Implement spending analytics

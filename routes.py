@@ -287,3 +287,4 @@ def get_summary():
 # Configure database models
 # Add expense tracking models
 # Implement budget tracking
+# Refactor authentication logic

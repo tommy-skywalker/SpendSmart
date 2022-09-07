@@ -150,3 +150,4 @@ if __name__ == '__main__':
 # Add category management
 # Add category color coding
 # Add budget period support
+# Improve error handling

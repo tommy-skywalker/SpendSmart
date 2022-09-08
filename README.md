@@ -249,3 +249,5 @@ python app.py
 <!-- Clean up unused code -->
 
 <!-- Add login endpoint -->
+
+<!-- Optimize database queries -->

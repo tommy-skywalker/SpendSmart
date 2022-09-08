@@ -288,3 +288,4 @@ def get_summary():
 # Add expense tracking models
 # Implement budget tracking
 # Refactor authentication logic
+# Add input validation

@@ -251,3 +251,5 @@ python app.py
 <!-- Add login endpoint -->
 
 <!-- Optimize database queries -->
+
+<!-- Add pagination to expense list -->

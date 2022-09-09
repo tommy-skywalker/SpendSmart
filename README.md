@@ -253,3 +253,5 @@ python app.py
 <!-- Optimize database queries -->
 
 <!-- Add pagination to expense list -->
+
+<!-- Improve API response format -->

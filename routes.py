@@ -289,3 +289,4 @@ def get_summary():
 # Implement budget tracking
 # Refactor authentication logic
 # Add input validation
+# Implement rate limiting

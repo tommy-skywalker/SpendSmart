@@ -204,3 +204,4 @@ class Budget(db.Model):
 # Implement date filtering for expenses
 # Implement spending analytics
 # Implement budget alerts
+# Add API documentation

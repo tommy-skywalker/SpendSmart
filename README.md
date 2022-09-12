@@ -255,3 +255,5 @@ python app.py
 <!-- Add pagination to expense list -->
 
 <!-- Improve API response format -->
+
+<!-- Fix expense deletion bug -->

@@ -102,3 +102,4 @@ class Config:
 # Initial project setup
 # Implement user registration
 # Add expense export functionality
+# Fix date parsing issue

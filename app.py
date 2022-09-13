@@ -151,3 +151,4 @@ if __name__ == '__main__':
 # Add category color coding
 # Add budget period support
 # Improve error handling
+# Resolve category assignment error

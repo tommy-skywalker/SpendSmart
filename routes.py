@@ -290,3 +290,4 @@ def get_summary():
 # Refactor authentication logic
 # Add input validation
 # Implement rate limiting
+# Correct authentication token expiry

@@ -180,3 +180,4 @@ def get_spending_trend(user_id, months=6):
 # Add request logging
 # Improve code organization
 # Fix budget calculation
+# Fix timezone handling

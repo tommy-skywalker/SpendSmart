@@ -205,3 +205,4 @@ class Budget(db.Model):
 # Implement spending analytics
 # Implement budget alerts
 # Add API documentation
+# Resolve database migration issue

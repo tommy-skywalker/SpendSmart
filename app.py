@@ -152,3 +152,4 @@ if __name__ == '__main__':
 # Add budget period support
 # Improve error handling
 # Resolve category assignment error
+# Fix expense amount validation

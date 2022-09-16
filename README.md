@@ -259,3 +259,5 @@ python app.py
 <!-- Fix expense deletion bug -->
 
 <!-- Correct category color default -->
+
+<!-- Fix user registration validation -->

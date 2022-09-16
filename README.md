@@ -257,3 +257,5 @@ python app.py
 <!-- Improve API response format -->
 
 <!-- Fix expense deletion bug -->
+
+<!-- Correct category color default -->

@@ -153,3 +153,4 @@ if __name__ == '__main__':
 # Improve error handling
 # Resolve category assignment error
 # Fix expense amount validation
+# Add integration tests for routes

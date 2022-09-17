@@ -261,3 +261,5 @@ python app.py
 <!-- Correct category color default -->
 
 <!-- Fix user registration validation -->
+
+<!-- Add unit tests for models -->

@@ -182,3 +182,4 @@ def get_spending_trend(user_id, months=6):
 # Fix budget calculation
 # Fix timezone handling
 # Improve test coverage
+# Add test fixtures

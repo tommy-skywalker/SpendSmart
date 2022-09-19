@@ -291,3 +291,4 @@ def get_summary():
 # Add input validation
 # Implement rate limiting
 # Correct authentication token expiry
+# Add API endpoint tests

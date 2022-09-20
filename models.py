@@ -206,3 +206,4 @@ class Budget(db.Model):
 # Implement budget alerts
 # Add API documentation
 # Resolve database migration issue
+# Test authentication flow

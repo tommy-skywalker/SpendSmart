@@ -184,3 +184,4 @@ def get_spending_trend(user_id, months=6):
 # Improve test coverage
 # Add test fixtures
 # Fix failing tests
+# Add API documentation

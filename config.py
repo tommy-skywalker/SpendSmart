@@ -103,3 +103,4 @@ class Config:
 # Implement user registration
 # Add expense export functionality
 # Fix date parsing issue
+# Document authentication flow

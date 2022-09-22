@@ -208,3 +208,4 @@ class Budget(db.Model):
 # Resolve database migration issue
 # Test authentication flow
 # Add edge case tests
+# Add code comments

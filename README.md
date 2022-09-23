@@ -265,3 +265,5 @@ python app.py
 <!-- Add unit tests for models -->
 
 <!-- Update README -->
+
+<!-- Update requirements.txt -->

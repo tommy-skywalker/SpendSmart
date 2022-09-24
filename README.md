@@ -267,3 +267,5 @@ python app.py
 <!-- Update README -->
 
 <!-- Update requirements.txt -->
+
+<!-- Add usage examples -->

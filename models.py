@@ -209,3 +209,4 @@ class Budget(db.Model):
 # Test authentication flow
 # Add edge case tests
 # Add code comments
+# Document database schema

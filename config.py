@@ -104,3 +104,4 @@ class Config:
 # Add expense export functionality
 # Fix date parsing issue
 # Document authentication flow
+# Update environment variables

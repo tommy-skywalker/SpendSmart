@@ -210,3 +210,4 @@ class Budget(db.Model):
 # Add edge case tests
 # Add code comments
 # Document database schema
+# Add development configuration

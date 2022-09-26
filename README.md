@@ -269,3 +269,5 @@ python app.py
 <!-- Update requirements.txt -->
 
 <!-- Add usage examples -->
+
+<!-- Configure CORS settings -->

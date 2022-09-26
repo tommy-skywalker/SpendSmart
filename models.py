@@ -211,3 +211,4 @@ class Budget(db.Model):
 # Add code comments
 # Document database schema
 # Add development configuration
+# Add production config

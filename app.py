@@ -155,3 +155,4 @@ if __name__ == '__main__':
 # Fix expense amount validation
 # Add integration tests for routes
 # Add deployment guide
+# Add Docker configuration

@@ -271,3 +271,5 @@ python app.py
 <!-- Add usage examples -->
 
 <!-- Configure CORS settings -->
+
+<!-- Update .gitignore -->

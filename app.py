@@ -156,3 +156,4 @@ if __name__ == '__main__':
 # Add integration tests for routes
 # Add deployment guide
 # Add Docker configuration
+# Configure logging

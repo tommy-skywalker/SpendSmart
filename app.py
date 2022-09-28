@@ -157,3 +157,4 @@ if __name__ == '__main__':
 # Add deployment guide
 # Add Docker configuration
 # Configure logging
+# Add error handling middleware

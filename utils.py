@@ -185,3 +185,4 @@ def get_spending_trend(user_id, months=6):
 # Add test fixtures
 # Fix failing tests
 # Add API documentation
+# Implement expense filtering

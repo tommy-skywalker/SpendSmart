@@ -105,3 +105,4 @@ class Config:
 # Fix date parsing issue
 # Document authentication flow
 # Update environment variables
+# Add expense categories endpoint

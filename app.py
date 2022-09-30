@@ -158,3 +158,4 @@ if __name__ == '__main__':
 # Add Docker configuration
 # Configure logging
 # Add error handling middleware
+# Add spending trends analysis

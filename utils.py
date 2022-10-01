@@ -186,3 +186,4 @@ def get_spending_trend(user_id, months=6):
 # Fix failing tests
 # Add API documentation
 # Implement expense filtering
+# Add expense recurrence support

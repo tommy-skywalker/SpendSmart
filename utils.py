@@ -187,3 +187,4 @@ def get_spending_trend(user_id, months=6):
 # Add API documentation
 # Implement expense filtering
 # Add expense recurrence support
+# Implement expense tags

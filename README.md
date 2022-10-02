@@ -275,3 +275,5 @@ python app.py
 <!-- Update .gitignore -->
 
 <!-- Create budget vs actual comparison -->
+
+<!-- Add expense attachments -->

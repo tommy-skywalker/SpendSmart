@@ -159,3 +159,4 @@ if __name__ == '__main__':
 # Configure logging
 # Add error handling middleware
 # Add spending trends analysis
+# Implement expense sharing

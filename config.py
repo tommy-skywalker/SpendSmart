@@ -106,3 +106,4 @@ class Config:
 # Document authentication flow
 # Update environment variables
 # Add expense categories endpoint
+# Add expense reminders

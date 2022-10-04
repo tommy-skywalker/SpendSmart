@@ -277,3 +277,5 @@ python app.py
 <!-- Create budget vs actual comparison -->
 
 <!-- Add expense attachments -->
+
+<!-- Improve API response structure -->

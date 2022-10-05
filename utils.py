@@ -190,3 +190,4 @@ def get_spending_trend(user_id, months=6):
 # Implement expense tags
 # Create spending goals
 # Add response pagination
+# Implement sorting options

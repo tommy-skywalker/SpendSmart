@@ -279,3 +279,5 @@ python app.py
 <!-- Add expense attachments -->
 
 <!-- Improve API response structure -->
+
+<!-- Add response compression -->

@@ -212,3 +212,4 @@ class Budget(db.Model):
 # Document database schema
 # Add development configuration
 # Add production config
+# Implement caching

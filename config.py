@@ -107,3 +107,4 @@ class Config:
 # Update environment variables
 # Add expense categories endpoint
 # Add expense reminders
+# Implement soft deletes

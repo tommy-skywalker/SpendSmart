@@ -160,3 +160,4 @@ if __name__ == '__main__':
 # Add error handling middleware
 # Add spending trends analysis
 # Implement expense sharing
+# Add database constraints

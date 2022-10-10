@@ -161,3 +161,4 @@ if __name__ == '__main__':
 # Add spending trends analysis
 # Implement expense sharing
 # Add database constraints
+# Add audit logging

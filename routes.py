@@ -294,3 +294,4 @@ def get_summary():
 # Add API endpoint tests
 # Improve error messages
 # Add request validation
+# Optimize category queries

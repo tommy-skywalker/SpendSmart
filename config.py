@@ -108,3 +108,4 @@ class Config:
 # Add expense categories endpoint
 # Add expense reminders
 # Implement soft deletes
+# Add database migrations

@@ -295,3 +295,4 @@ def get_summary():
 # Improve error messages
 # Add request validation
 # Optimize category queries
+# Improve data integrity

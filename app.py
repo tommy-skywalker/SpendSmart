@@ -162,3 +162,4 @@ if __name__ == '__main__':
 # Implement expense sharing
 # Add database constraints
 # Add audit logging
+# Implement JWT refresh tokens

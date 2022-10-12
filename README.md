@@ -281,3 +281,5 @@ python app.py
 <!-- Improve API response structure -->
 
 <!-- Add response compression -->
+
+<!-- Add password strength validation -->

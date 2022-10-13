@@ -109,3 +109,4 @@ class Config:
 # Add expense reminders
 # Implement soft deletes
 # Add database migrations
+# Add rate limiting

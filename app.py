@@ -163,3 +163,4 @@ if __name__ == '__main__':
 # Add database constraints
 # Add audit logging
 # Implement JWT refresh tokens
+# Add session management

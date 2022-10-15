@@ -110,3 +110,4 @@ class Config:
 # Implement soft deletes
 # Add database migrations
 # Add rate limiting
+# Improve authentication security

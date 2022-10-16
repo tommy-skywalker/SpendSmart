@@ -164,3 +164,4 @@ if __name__ == '__main__':
 # Add audit logging
 # Implement JWT refresh tokens
 # Add session management
+# Add database connection pooling

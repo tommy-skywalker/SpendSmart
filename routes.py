@@ -298,3 +298,4 @@ def get_summary():
 # Improve data integrity
 # Improve input sanitization
 # Implement secure password reset
+# Optimize category loading

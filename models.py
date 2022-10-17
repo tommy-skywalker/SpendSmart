@@ -214,3 +214,4 @@ class Budget(db.Model):
 # Add production config
 # Implement caching
 # Add database indexes
+# Implement query caching

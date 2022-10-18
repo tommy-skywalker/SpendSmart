@@ -299,3 +299,4 @@ def get_summary():
 # Improve input sanitization
 # Implement secure password reset
 # Optimize category loading
+# Add lazy loading for relationships

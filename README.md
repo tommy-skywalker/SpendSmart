@@ -283,3 +283,5 @@ python app.py
 <!-- Add response compression -->
 
 <!-- Add password strength validation -->
+
+<!-- Optimize budget calculations -->

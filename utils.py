@@ -197,3 +197,4 @@ def get_spending_trend(user_id, months=6):
 # Optimize expense retrieval
 # Implement recurring expenses
 # Create expense reports
+# Implement expense import

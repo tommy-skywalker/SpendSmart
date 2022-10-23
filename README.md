@@ -285,3 +285,5 @@ python app.py
 <!-- Add password strength validation -->
 
 <!-- Optimize budget calculations -->
+
+<!-- Add multi-currency support -->

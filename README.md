@@ -287,3 +287,5 @@ python app.py
 <!-- Optimize budget calculations -->
 
 <!-- Add multi-currency support -->
+
+<!-- Create expense categories hierarchy -->

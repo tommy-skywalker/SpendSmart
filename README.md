@@ -289,3 +289,5 @@ python app.py
 <!-- Add multi-currency support -->
 
 <!-- Create expense categories hierarchy -->
+
+<!-- Extract business logic -->

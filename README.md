@@ -291,3 +291,5 @@ python app.py
 <!-- Create expense categories hierarchy -->
 
 <!-- Extract business logic -->
+
+<!-- Add service layer -->

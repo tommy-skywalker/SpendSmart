@@ -293,3 +293,5 @@ python app.py
 <!-- Extract business logic -->
 
 <!-- Add service layer -->
+
+<!-- Improve error handling -->

@@ -295,3 +295,5 @@ python app.py
 <!-- Add service layer -->
 
 <!-- Improve error handling -->
+
+<!-- Add type hints -->

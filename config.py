@@ -115,3 +115,4 @@ class Config:
 # Add data export
 # Refactor models
 # Update dependencies
+# Fix deprecated warnings

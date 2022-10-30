@@ -117,3 +117,4 @@ class Config:
 # Update dependencies
 # Fix deprecated warnings
 # Clean up unused code
+# Add linting rules

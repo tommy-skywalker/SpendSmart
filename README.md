@@ -299,3 +299,5 @@ python app.py
 <!-- Add type hints -->
 
 <!-- Update Flask version -->
+
+<!-- Update documentation -->

@@ -218,3 +218,4 @@ class Budget(db.Model):
 # Add expense templates
 # Add expense splitting
 # Improve code structure
+# Initial project setup

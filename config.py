@@ -118,3 +118,4 @@ class Config:
 # Fix deprecated warnings
 # Clean up unused code
 # Add linting rules
+# Add expense tracking models

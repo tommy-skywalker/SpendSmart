@@ -169,3 +169,4 @@ if __name__ == '__main__':
 # Refactor utilities
 # Improve code quality
 # Configure database models
+# Implement user registration

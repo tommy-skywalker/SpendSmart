@@ -170,3 +170,4 @@ if __name__ == '__main__':
 # Improve code quality
 # Configure database models
 # Implement user registration
+# Create expense CRUD operations

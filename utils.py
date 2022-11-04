@@ -200,3 +200,4 @@ def get_spending_trend(user_id, months=6):
 # Implement expense import
 # Fix code style issues
 # Add Flask framework
+# Add login endpoint

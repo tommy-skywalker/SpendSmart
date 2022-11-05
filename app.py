@@ -171,3 +171,4 @@ if __name__ == '__main__':
 # Configure database models
 # Implement user registration
 # Create expense CRUD operations
+# Implement budget tracking

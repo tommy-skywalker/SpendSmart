@@ -119,3 +119,4 @@ class Config:
 # Clean up unused code
 # Add linting rules
 # Add expense tracking models
+# Add category management

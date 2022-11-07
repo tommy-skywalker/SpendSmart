@@ -202,3 +202,4 @@ def get_spending_trend(user_id, months=6):
 # Add Flask framework
 # Add login endpoint
 # Implement date filtering for expenses
+# Add category color coding

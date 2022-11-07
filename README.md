@@ -301,3 +301,5 @@ python app.py
 <!-- Update Flask version -->
 
 <!-- Update documentation -->
+
+<!-- Create expense search functionality -->

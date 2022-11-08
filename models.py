@@ -220,3 +220,4 @@ class Budget(db.Model):
 # Improve code structure
 # Initial project setup
 # Add expense validation
+# Add budget period support

@@ -120,3 +120,4 @@ class Config:
 # Add linting rules
 # Add expense tracking models
 # Add category management
+# Implement spending analytics

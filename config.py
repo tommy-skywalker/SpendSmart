@@ -121,3 +121,4 @@ class Config:
 # Add expense tracking models
 # Add category management
 # Implement spending analytics
+# Add monthly expense summary

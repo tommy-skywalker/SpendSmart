@@ -203,3 +203,4 @@ def get_spending_trend(user_id, months=6):
 # Add login endpoint
 # Implement date filtering for expenses
 # Add category color coding
+# Create category-wise spending report

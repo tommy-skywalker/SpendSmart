@@ -302,3 +302,4 @@ def get_summary():
 # Add lazy loading for relationships
 # Refactor route handlers
 # Set up authentication system
+# Implement budget alerts

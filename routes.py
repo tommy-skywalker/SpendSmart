@@ -303,3 +303,4 @@ def get_summary():
 # Refactor route handlers
 # Set up authentication system
 # Implement budget alerts
+# Optimize database queries

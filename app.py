@@ -174,3 +174,4 @@ if __name__ == '__main__':
 # Implement budget tracking
 # Add expense export functionality
 # Improve error handling
+# Add input validation

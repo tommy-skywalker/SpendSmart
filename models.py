@@ -221,3 +221,4 @@ class Budget(db.Model):
 # Initial project setup
 # Add expense validation
 # Add budget period support
+# Add pagination to expense list

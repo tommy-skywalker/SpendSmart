@@ -206,3 +206,4 @@ def get_spending_trend(user_id, months=6):
 # Create category-wise spending report
 # Refactor authentication logic
 # Improve API response format
+# Implement rate limiting

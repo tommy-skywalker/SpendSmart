@@ -304,3 +304,4 @@ def get_summary():
 # Set up authentication system
 # Implement budget alerts
 # Optimize database queries
+# Add request logging

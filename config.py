@@ -122,3 +122,4 @@ class Config:
 # Add category management
 # Implement spending analytics
 # Add monthly expense summary
+# Improve code organization

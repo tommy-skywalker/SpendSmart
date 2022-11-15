@@ -207,3 +207,4 @@ def get_spending_trend(user_id, months=6):
 # Refactor authentication logic
 # Improve API response format
 # Implement rate limiting
+# Add API documentation

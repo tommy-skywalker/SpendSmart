@@ -208,3 +208,4 @@ def get_spending_trend(user_id, months=6):
 # Improve API response format
 # Implement rate limiting
 # Add API documentation
+# Fix expense deletion bug

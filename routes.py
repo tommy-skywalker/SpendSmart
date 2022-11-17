@@ -305,3 +305,4 @@ def get_summary():
 # Implement budget alerts
 # Optimize database queries
 # Add request logging
+# Fix budget calculation

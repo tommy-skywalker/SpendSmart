@@ -123,3 +123,4 @@ class Config:
 # Implement spending analytics
 # Add monthly expense summary
 # Improve code organization
+# Resolve category assignment error

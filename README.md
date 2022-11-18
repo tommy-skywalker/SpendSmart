@@ -303,3 +303,5 @@ python app.py
 <!-- Update documentation -->
 
 <!-- Create expense search functionality -->
+
+<!-- Fix timezone handling -->

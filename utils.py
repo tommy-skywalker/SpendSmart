@@ -210,3 +210,4 @@ def get_spending_trend(user_id, months=6):
 # Add API documentation
 # Fix expense deletion bug
 # Correct authentication token expiry
+# Fix expense amount validation

@@ -306,3 +306,4 @@ def get_summary():
 # Optimize database queries
 # Add request logging
 # Fix budget calculation
+# Correct category color default

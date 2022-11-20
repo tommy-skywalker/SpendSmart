@@ -305,3 +305,5 @@ python app.py
 <!-- Create expense search functionality -->
 
 <!-- Fix timezone handling -->
+
+<!-- Fix user registration validation -->

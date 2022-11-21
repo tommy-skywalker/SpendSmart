@@ -307,3 +307,4 @@ def get_summary():
 # Add request logging
 # Fix budget calculation
 # Correct category color default
+# Add unit tests for models

@@ -308,3 +308,4 @@ def get_summary():
 # Fix budget calculation
 # Correct category color default
 # Add unit tests for models
+# Add test fixtures

@@ -177,3 +177,4 @@ if __name__ == '__main__':
 # Add input validation
 # Fix date parsing issue
 # Resolve database migration issue
+# Improve test coverage

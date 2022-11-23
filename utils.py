@@ -212,3 +212,4 @@ def get_spending_trend(user_id, months=6):
 # Correct authentication token expiry
 # Fix expense amount validation
 # Add integration tests for routes
+# Fix failing tests

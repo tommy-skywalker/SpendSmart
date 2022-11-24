@@ -307,3 +307,5 @@ python app.py
 <!-- Fix timezone handling -->
 
 <!-- Fix user registration validation -->
+
+<!-- Test authentication flow -->

@@ -309,3 +309,4 @@ def get_summary():
 # Correct category color default
 # Add unit tests for models
 # Add test fixtures
+# Add edge case tests

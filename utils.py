@@ -214,3 +214,4 @@ def get_spending_trend(user_id, months=6):
 # Add integration tests for routes
 # Fix failing tests
 # Add API endpoint tests
+# Update README

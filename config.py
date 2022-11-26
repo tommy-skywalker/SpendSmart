@@ -124,3 +124,4 @@ class Config:
 # Add monthly expense summary
 # Improve code organization
 # Resolve category assignment error
+# Document authentication flow

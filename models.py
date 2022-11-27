@@ -222,3 +222,4 @@ class Budget(db.Model):
 # Add expense validation
 # Add budget period support
 # Add pagination to expense list
+# Update requirements.txt

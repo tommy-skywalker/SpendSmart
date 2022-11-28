@@ -311,3 +311,4 @@ def get_summary():
 # Add test fixtures
 # Add edge case tests
 # Add code comments
+# Add usage examples

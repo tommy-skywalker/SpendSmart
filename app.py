@@ -179,3 +179,4 @@ if __name__ == '__main__':
 # Resolve database migration issue
 # Improve test coverage
 # Add deployment guide
+# Add development configuration

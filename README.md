@@ -309,3 +309,5 @@ python app.py
 <!-- Fix user registration validation -->
 
 <!-- Test authentication flow -->
+
+<!-- Configure CORS settings -->

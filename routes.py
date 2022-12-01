@@ -312,3 +312,4 @@ def get_summary():
 # Add edge case tests
 # Add code comments
 # Add usage examples
+# Update .gitignore

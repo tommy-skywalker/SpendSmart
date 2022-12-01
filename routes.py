@@ -313,3 +313,4 @@ def get_summary():
 # Add code comments
 # Add usage examples
 # Update .gitignore
+# Add Docker configuration

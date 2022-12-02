@@ -219,3 +219,4 @@ def get_spending_trend(user_id, months=6):
 # Update environment variables
 # Add production config
 # Configure logging
+# Add error handling middleware

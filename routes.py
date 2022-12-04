@@ -315,3 +315,4 @@ def get_summary():
 # Update .gitignore
 # Add Docker configuration
 # Implement expense filtering
+# Add spending trends analysis

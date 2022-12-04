@@ -316,3 +316,4 @@ def get_summary():
 # Add Docker configuration
 # Implement expense filtering
 # Add spending trends analysis
+# Create budget vs actual comparison

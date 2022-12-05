@@ -311,3 +311,5 @@ python app.py
 <!-- Test authentication flow -->
 
 <!-- Configure CORS settings -->
+
+<!-- Add expense recurrence support -->

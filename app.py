@@ -181,3 +181,4 @@ if __name__ == '__main__':
 # Add deployment guide
 # Add development configuration
 # Add expense categories endpoint
+# Implement expense tags

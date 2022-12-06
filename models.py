@@ -224,3 +224,4 @@ class Budget(db.Model):
 # Add pagination to expense list
 # Update requirements.txt
 # Document database schema
+# Add expense attachments

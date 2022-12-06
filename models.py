@@ -225,3 +225,4 @@ class Budget(db.Model):
 # Update requirements.txt
 # Document database schema
 # Add expense attachments
+# Create spending goals

@@ -182,3 +182,4 @@ if __name__ == '__main__':
 # Add development configuration
 # Add expense categories endpoint
 # Implement expense tags
+# Implement expense sharing

@@ -226,3 +226,4 @@ class Budget(db.Model):
 # Document database schema
 # Add expense attachments
 # Create spending goals
+# Add expense reminders

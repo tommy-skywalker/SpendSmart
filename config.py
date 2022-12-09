@@ -125,3 +125,4 @@ class Config:
 # Improve code organization
 # Resolve category assignment error
 # Document authentication flow
+# Add filtering parameters

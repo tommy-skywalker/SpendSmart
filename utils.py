@@ -221,3 +221,4 @@ def get_spending_trend(user_id, months=6):
 # Configure logging
 # Add error handling middleware
 # Add response pagination
+# Implement sorting options

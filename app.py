@@ -184,3 +184,4 @@ if __name__ == '__main__':
 # Implement expense tags
 # Implement expense sharing
 # Improve API response structure
+# Add response compression

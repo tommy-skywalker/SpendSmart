@@ -227,3 +227,4 @@ class Budget(db.Model):
 # Add expense attachments
 # Create spending goals
 # Add expense reminders
+# Optimize expense queries

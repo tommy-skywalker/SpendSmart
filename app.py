@@ -185,3 +185,4 @@ if __name__ == '__main__':
 # Implement expense sharing
 # Improve API response structure
 # Add response compression
+# Add database indexes

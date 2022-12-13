@@ -228,3 +228,4 @@ class Budget(db.Model):
 # Create spending goals
 # Add expense reminders
 # Optimize expense queries
+# Add database constraints

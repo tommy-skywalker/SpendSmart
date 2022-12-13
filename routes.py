@@ -317,3 +317,4 @@ def get_summary():
 # Implement expense filtering
 # Add spending trends analysis
 # Create budget vs actual comparison
+# Implement soft deletes

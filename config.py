@@ -126,3 +126,4 @@ class Config:
 # Resolve category assignment error
 # Document authentication flow
 # Add filtering parameters
+# Optimize category queries

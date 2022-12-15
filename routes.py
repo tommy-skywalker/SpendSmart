@@ -318,3 +318,4 @@ def get_summary():
 # Add spending trends analysis
 # Create budget vs actual comparison
 # Implement soft deletes
+# Add database migrations

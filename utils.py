@@ -225,3 +225,4 @@ def get_spending_trend(user_id, months=6):
 # Improve error messages
 # Implement caching
 # Add audit logging
+# Add password strength validation

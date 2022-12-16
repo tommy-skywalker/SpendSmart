@@ -319,3 +319,4 @@ def get_summary():
 # Create budget vs actual comparison
 # Implement soft deletes
 # Add database migrations
+# Implement JWT refresh tokens

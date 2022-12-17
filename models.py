@@ -229,3 +229,4 @@ class Budget(db.Model):
 # Add expense reminders
 # Optimize expense queries
 # Add database constraints
+# Improve input sanitization

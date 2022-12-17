@@ -127,3 +127,4 @@ class Config:
 # Document authentication flow
 # Add filtering parameters
 # Optimize category queries
+# Add rate limiting

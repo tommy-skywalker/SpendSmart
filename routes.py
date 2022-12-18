@@ -320,3 +320,4 @@ def get_summary():
 # Implement soft deletes
 # Add database migrations
 # Implement JWT refresh tokens
+# Implement secure password reset

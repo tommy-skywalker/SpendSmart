@@ -321,3 +321,4 @@ def get_summary():
 # Add database migrations
 # Implement JWT refresh tokens
 # Implement secure password reset
+# Improve authentication security

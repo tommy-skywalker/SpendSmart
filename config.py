@@ -128,3 +128,4 @@ class Config:
 # Add filtering parameters
 # Optimize category queries
 # Add rate limiting
+# Add session management

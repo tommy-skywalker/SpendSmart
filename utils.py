@@ -226,3 +226,4 @@ def get_spending_trend(user_id, months=6):
 # Implement caching
 # Add audit logging
 # Add password strength validation
+# Add database connection pooling

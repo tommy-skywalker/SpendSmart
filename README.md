@@ -315,3 +315,5 @@ python app.py
 <!-- Add expense recurrence support -->
 
 <!-- Add request validation -->
+
+<!-- Optimize expense retrieval -->

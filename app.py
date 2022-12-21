@@ -187,3 +187,4 @@ if __name__ == '__main__':
 # Add response compression
 # Add database indexes
 # Improve data integrity
+# Implement query caching

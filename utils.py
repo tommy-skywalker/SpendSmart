@@ -228,3 +228,4 @@ def get_spending_trend(user_id, months=6):
 # Add password strength validation
 # Add database connection pooling
 # Optimize category loading
+# Add lazy loading for relationships

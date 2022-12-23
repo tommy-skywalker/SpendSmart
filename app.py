@@ -188,3 +188,4 @@ if __name__ == '__main__':
 # Add database indexes
 # Improve data integrity
 # Implement query caching
+# Optimize budget calculations

@@ -129,3 +129,4 @@ class Config:
 # Optimize category queries
 # Add rate limiting
 # Add session management
+# Add background job processing

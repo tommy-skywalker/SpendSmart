@@ -231,3 +231,4 @@ class Budget(db.Model):
 # Add database constraints
 # Improve input sanitization
 # Add CSRF protection
+# Add expense templates

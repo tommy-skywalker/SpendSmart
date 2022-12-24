@@ -189,3 +189,4 @@ if __name__ == '__main__':
 # Improve data integrity
 # Implement query caching
 # Optimize budget calculations
+# Implement recurring expenses

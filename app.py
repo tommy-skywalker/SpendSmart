@@ -190,3 +190,4 @@ if __name__ == '__main__':
 # Implement query caching
 # Optimize budget calculations
 # Implement recurring expenses
+# Add expense splitting

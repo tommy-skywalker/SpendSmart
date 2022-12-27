@@ -132,3 +132,4 @@ class Config:
 # Add background job processing
 # Create expense reports
 # Add data export
+# Add multi-currency support

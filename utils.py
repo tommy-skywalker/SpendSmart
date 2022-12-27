@@ -229,3 +229,4 @@ def get_spending_trend(user_id, months=6):
 # Add database connection pooling
 # Optimize category loading
 # Add lazy loading for relationships
+# Create expense categories hierarchy

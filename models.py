@@ -232,3 +232,4 @@ class Budget(db.Model):
 # Improve input sanitization
 # Add CSRF protection
 # Add expense templates
+# Refactor route handlers

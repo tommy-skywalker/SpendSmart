@@ -230,3 +230,4 @@ def get_spending_trend(user_id, months=6):
 # Optimize category loading
 # Add lazy loading for relationships
 # Create expense categories hierarchy
+# Extract business logic

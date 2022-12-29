@@ -322,3 +322,4 @@ def get_summary():
 # Implement JWT refresh tokens
 # Implement secure password reset
 # Improve authentication security
+# Add service layer

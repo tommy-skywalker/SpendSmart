@@ -321,3 +321,5 @@ python app.py
 <!-- Improve API response time -->
 
 <!-- Implement expense import -->
+
+<!-- Improve code structure -->

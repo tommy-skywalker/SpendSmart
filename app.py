@@ -191,3 +191,4 @@ if __name__ == '__main__':
 # Optimize budget calculations
 # Implement recurring expenses
 # Add expense splitting
+# Improve error handling
